@@ -116,7 +116,7 @@ const ARTS = [
     time: "5 Jam 37 Menit",
     image: "images/november-2026/xchara.jpeg",
     type: "Character",
-    description: "Karakter ini dari serial animasi berjudul X!Tale dan Underverse. Bisa dibilang jadi karakter utamanya. Saat gambar ini dibuat, pengembangan karakter ini agak ambigu saat aku menonton animasinya. BTW, klik tombol referensi untuk menonton seriesnya.",
+    description: "Sebenarnya aku ingin menyelesaikan gambar ini pada bulan oktober 2026. Karakter ini dari serial animasi berjudul X!Tale dan Underverse. Bisa dibilang jadi karakter utamanya. Saat gambar ini dibuat, pengembangan karakter ini agak ambigu saat aku menonton animasinya. BTW, klik tombol referensi untuk menonton seriesnya.",
     reference: "https://youtu.be/iGdb18DfWMg?si=NyKC-AbHDBI2gDfl"
   }
 ];
