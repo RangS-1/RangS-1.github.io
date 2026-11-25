@@ -78,5 +78,45 @@ const ARTS = [
     type: "Abstract",
     description: "Gambar ini dibuat sebagai tugas pada pelajaran Seni Rupa. Semacam game yang dimana setiap 2 menit, gambar di acak dan diberikan kepada orang lain untuk digambar sesuai kreasi mereka. Aku sebenarnya ingin membuat pantai tetapi malah menjadi seperti gedung ketika gambar kembali padaku. Jadi, gambar ini dibuat oleh 4 otak (teman-temanku) yaitu Fazri, Riyad, Azka Al Fawwaz, dan diriku sendiri.",
     reference: "none"
+  },
+  {
+    id: 10,
+    artName: "The Rook",
+    date: "2026-11-10",
+    time: "1 Jam 21 Menit",
+    image: "images/november-2026/the_rook.jpeg",
+    type: "Abstract",
+    description: "Gambar ini dibuat sebagai tugas pada pelajaran Seni Rupa. Teknik hitam legam alias siluet.",
+    reference: "none"
+  },
+  {
+    id: 11,
+    artName: "The End",
+    date: "2026-11-17",
+    time: "35 Menit",
+    image: "images/november-2026/the_end.jpeg",
+    type: "Abstract",
+    description: "Apakah gambar ini sudah bisa disebut One Line Art? Entahlah, aku juga tak tahu",
+    reference: "none"
+  },
+  {
+    id: 12,
+    artName: "Dawn To Abyss",
+    date: "2026-11-24",
+    time: "35 Menit",
+    image: "images/november-2026/dawn_to_abyss.jpeg",
+    type: "Abstract",
+    description: "Jujur tidak bisa membuatnya rata hanya menggunakan pensil. Tapi, gambar ini dibuat dengan membuat garis acak lalu menghapusnya. Bisa dibilang subtraktif atau apalah istilahnya.",
+    reference: "none"
+  },
+  {
+    id: 13,
+    artName: "X!Chara",
+    date: "2026-11-25",
+    time: "5 Jam 37 Menit",
+    image: "images/november-2026/xchara.jpeg",
+    type: "Character",
+    description: "Karakter ini dari serial animasi berjudul X!Tale dan Underverse. Bisa dibilang jadi karakter utamanya. Saat gambar ini dibuat, pengembangan karakter ini agak ambigu saat aku menonton animasinya. BTW, klik tombol referensi untuk menonton seriesnya.",
+    reference: "https://youtu.be/iGdb18DfWMg?si=NyKC-AbHDBI2gDfl"
   }
 ];
