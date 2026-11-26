@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVC: 3 komponen arsitektur yang paling matang — ./RangS Blog</title>
+  <meta name="description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/model-view-controller/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="MVC: 3 komponen arsitektur yang paling matang">
+  <meta property="og:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/model-view-controller/image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MVC: 3 komponen arsitektur yang paling matang">
+  <meta name="twitter:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/model-view-controller/image.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"MVC: 3 komponen arsitektur yang paling matang",
+    "description":"Penjelasan lengkap tentang MVC dan kenapa disebut arsitektur yang matang.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-11-20",
+    "dateModified":"2026-11-20",
+    "keywords":[
+      "MVC",
+      "Lagu",
+      "abba"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-11-26</span>
+        <span>·</span>
+        <span>8 min read</span>
+      </div>
+      <h1 class="article-headline">MVC: 3 komponen arsitektur yang paling matang</h1>
+      <p class="article-summary">Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#mvc</span>
+        <span class="tag">#coding</span>
+        <span class="tag">#laravel</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Apa itu MVC?</h2>
+      <p>MVC adalah singkatan dari model, view, controller. 3 Komponen utama untuk membuat kode yang reusable dan mudah untuk dimaintain.</p>
+      <blockquote>
+        "MVC was created as an obvious solution to the general problem of giving users control over their information as seen from multiple perspectives."
+        <br>
+        — Trygve Reenskaug, pencipta pola MVC.
+      </blockquote>
+
+      <h2>Model, View, Controller</h2>
+      <img src="mvc.png" alt="Visualisasi Arsitektur MVC" style="width:50%;height:auto;border-radius:8px;margin:24px 0;">
+      <p>MVC adalah pola arsitektur aplikasi atau perangkat lunak yang terdiri dari 3 komponen utama yaitu Model, View, dan Controller.</p>
+      <p>Untuk artikel ini, aku akan perlihatkan pola arsitektur ini dengan framework laravel.</p>
+
+      <h2>Model</h2>
+      <p>Model merepresentasikan informasi atau data dari aplikasi. Lebih tepatnya, model merepresentasikan tabel dari basis data (database) aplikasi.</p>
+      <p>Model penting untuk menjaga data tetap terorganisir dan konsisten, serta menjaga data tetap sesuai dengan aturan dan logic yang telah didefinisikan. Di laravel, model tersimpan di:</p>
+      <pre><code>app\Models\</code></pre>
+      <p>Coba buka salah satu file pada folder tersebut. Kau mungkin akan melihat bagian seperti:</p>
+      <pre><code>protected $fillable = [
+        'name',
+        'email',
+        'password',
+    ];</code></pre>
+      <p>Kode tersebut mengartikan untuk memanipulasi data dengan nama table name, email, dan password. Jadi, bisa dibilang Model bertugas untuk semua hal yang memerlukan interaksi dengan sumber data.</p>
+      <p>Baca Juga: <a href="../the-bird-song/" target="_blank">The Bird Song: Menyelami Makna Lagu dan Teori Musik di Baliknya</a></p>
+
+      <h2>Bukan untuk pemenang</h2>
+      <p>Ketika kau mendengar lagu ini, mungkin kau hanya menganggap bahwa lagu ini digunakan untuk menunjukkan betapa superiornya seorang pemenang. Tetapi sebenarnya, lagu ini adalah refleksi bagi orang-orang yang gagal.</p>
+      <p>Lagu ini menggunakan perceraian sebagai interpretasi kegagalan, tetapi apakah hanya itu kegagalan? Hidup manusia diisi dengan kegagalan yang lebih banyak dari kemenangan yang didapat. Ajang lomba, pertemanan, percintaan, dan lainnya, itu semua melekat dalam hidup kita. Tetapi ada satu hal yang sangat penting, kita terus berusaha untuk mendapat kemenangan setiap saat dan tidak memberikan kepuasan, sementara satu kegagalan bisa menghancurkan semua yang kita menangkan secara instan.</p>
+      <p>Jangan pernah menyerah sekalipun mungkin kegagalan adalah takdir kita, karena hanya dengan kegagalan, semakin cepat kita frustrasi, semakin cepat frustrasi, maka semakin sadar juga bahwa kita belum mengeluarkan kemampuan maksimal bagi diri kita.</p>
+      <p>Ada satu nasihat dari seseorang yang selalu kuingat sampai sekarang, yaitu "Seseorang dengan bakat tanpa kekalahan hanyalah pisau karatan tanpa batu asahan". Beh, kata-kata hari ini gak tuh. Intinya adalah kekalahan itu wajar, yang tidak wajar adalah membiarkan kekalahan melahap diri kita untuk melanjutkan perjuangan menuju kemenangan.</p>      
+      
+      <h2>Kesimpulan</h2>
+      <p>
+        Lagu "The Winner Takes It All" mengajarkan kita untuk selalu berjuang, sepahit apa pun hidup, sekeji apa pun seseorang, sesuatu yang mengikat kita agar tidak maju hanyalah hama yang bisa dibuang jauh-jauh jika kita bersikap bodo amat. Kegagalan dalam percintaan menjadi salah satu contoh sederhana antara pemenang dan pecundang. Ingatlah satu hal, tidak ada pemenang ataupun pecundang, yang ada hanyalah pejuang.
+        <a href="https://youtu.be/Qwjfr_pCZ_w?si=17u67vK6ZsmpGEKX" target="_blank">
+          Link Lagu.
+          <img src="image.png" alt="Thumbnail Youtube from ABBA, The Winner Takes It All" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+        </a>
+      </p>
+    </div>
+
+    <div class="article-nav-row">
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'model-view-controller')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>
