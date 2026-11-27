@@ -249,8 +249,8 @@ const ARTICLES = [
     summary: "Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.",
     category: "technology",
     tags: ["the winner takes it all", "musik", "abba"],
-    date: "2026-11-26",
-    readTime: "8 min",
+    date: "2026-11-27",
+    readTime: "3 min",
     url: "/articles/model-view-controller/"
   }
 ];

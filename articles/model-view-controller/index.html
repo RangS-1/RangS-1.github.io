@@ -11,12 +11,12 @@
   <meta property="og:title" content="MVC: 3 komponen arsitektur yang paling matang">
   <meta property="og:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
   <meta name="robots" content="index, follow">
-  <meta property="og:image" content="https://rangs.blog/articles/model-view-controller/image.png">
+  <meta property="og:image" content="https://rangs.blog/articles/model-view-controller/mvc.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MVC: 3 komponen arsitektur yang paling matang">
   <meta name="twitter:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
-  <meta name="twitter:image" content="https://rangs.blog/articles/model-view-controller/image.png">
+  <meta name="twitter:image" content="https://rangs.blog/articles/model-view-controller/mvc.png">
 
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="icon" href="../../about/RangS_pfp.png">
@@ -66,8 +66,8 @@
     "dateModified":"2026-11-20",
     "keywords":[
       "MVC",
-      "Lagu",
-      "abba"
+      "Arsitektur",
+      "Coding"
     ]
   }
   </script>
@@ -99,7 +99,7 @@
         <span>·</span>
         <span>2026-11-26</span>
         <span>·</span>
-        <span>8 min read</span>
+        <span>3 min read</span>
       </div>
       <h1 class="article-headline">MVC: 3 komponen arsitektur yang paling matang</h1>
       <p class="article-summary">Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.</p>
@@ -120,36 +120,47 @@
       </blockquote>
 
       <h2>Model, View, Controller</h2>
-      <img src="mvc.png" alt="Visualisasi Arsitektur MVC" style="width:50%;height:auto;border-radius:8px;margin:24px 0;">
+      <img src="mvc.png" alt="Visualisasi Arsitektur MVC" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
       <p>MVC adalah pola arsitektur aplikasi atau perangkat lunak yang terdiri dari 3 komponen utama yaitu Model, View, dan Controller.</p>
       <p>Untuk artikel ini, aku akan perlihatkan pola arsitektur ini dengan framework laravel.</p>
 
       <h2>Model</h2>
       <p>Model merepresentasikan informasi atau data dari aplikasi. Lebih tepatnya, model merepresentasikan tabel dari basis data (database) aplikasi.</p>
       <p>Model penting untuk menjaga data tetap terorganisir dan konsisten, serta menjaga data tetap sesuai dengan aturan dan logic yang telah didefinisikan. Di laravel, model tersimpan di:</p>
-      <pre><code>app\Models\</code></pre>
+      <pre><code>app\Models\*.php</code></pre>
       <p>Coba buka salah satu file pada folder tersebut. Kau mungkin akan melihat bagian seperti:</p>
       <pre><code>protected $fillable = [
         'name',
         'email',
         'password',
     ];</code></pre>
-      <p>Kode tersebut mengartikan untuk memanipulasi data dengan nama table name, email, dan password. Jadi, bisa dibilang Model bertugas untuk semua hal yang memerlukan interaksi dengan sumber data.</p>
-      <p>Baca Juga: <a href="../the-bird-song/" target="_blank">The Bird Song: Menyelami Makna Lagu dan Teori Musik di Baliknya</a></p>
+      <p>Kode tersebut mengartikan untuk memanipulasi data dengan nama table name, email, dan password. Jadi, bisa dibilang Model bertugas untuk semua hal yang memerlukan interaksi dengan View</p>
 
-      <h2>Bukan untuk pemenang</h2>
-      <p>Ketika kau mendengar lagu ini, mungkin kau hanya menganggap bahwa lagu ini digunakan untuk menunjukkan betapa superiornya seorang pemenang. Tetapi sebenarnya, lagu ini adalah refleksi bagi orang-orang yang gagal.</p>
-      <p>Lagu ini menggunakan perceraian sebagai interpretasi kegagalan, tetapi apakah hanya itu kegagalan? Hidup manusia diisi dengan kegagalan yang lebih banyak dari kemenangan yang didapat. Ajang lomba, pertemanan, percintaan, dan lainnya, itu semua melekat dalam hidup kita. Tetapi ada satu hal yang sangat penting, kita terus berusaha untuk mendapat kemenangan setiap saat dan tidak memberikan kepuasan, sementara satu kegagalan bisa menghancurkan semua yang kita menangkan secara instan.</p>
-      <p>Jangan pernah menyerah sekalipun mungkin kegagalan adalah takdir kita, karena hanya dengan kegagalan, semakin cepat kita frustrasi, semakin cepat frustrasi, maka semakin sadar juga bahwa kita belum mengeluarkan kemampuan maksimal bagi diri kita.</p>
-      <p>Ada satu nasihat dari seseorang yang selalu kuingat sampai sekarang, yaitu "Seseorang dengan bakat tanpa kekalahan hanyalah pisau karatan tanpa batu asahan". Beh, kata-kata hari ini gak tuh. Intinya adalah kekalahan itu wajar, yang tidak wajar adalah membiarkan kekalahan melahap diri kita untuk melanjutkan perjuangan menuju kemenangan.</p>      
-      
+      <h2>View</h2>
+      <p>Dalam MVC, View adalah segala hal yang dilihat oleh pengguna akhir seperti UI/UX, form, dan lain-lain. </p>
+      <p>View biasanya dipisahkan menjadi komponen-komponen yang bisa dipakai ulang oleh berbagai bagian aplikasi. Jika di laravel, kau mungkin tak asing dengan command:</p>
+	    <pre><code>@extends('layout')</code></pre>
+      <p>Nah, itu adalah salah satu contoh di laravel untuk membuat komponen-komponen yang reusable. Jika di laravel, komponen View berada di folder:</p>
+      <pre><code>resources/views/*.blade.php</code></pre>
+
+      <h2>Controller</h2>
+      <p>Setelah membuat Model dan View, mereka berdua belum bisa berkomunikasi satu sama lain, sehingga mereka membutuhkan otak yang disebut sebagai Controller</p>
+      <p>Controller adalah otak yang berfungsi untuk menjadi perantara antara input dari pengguna, mengatur alur sebuah proses, serta menghubungkan Model dengan View.</p>
+      <pre><code>public function index():View
+{
+    $rombels = Rombel::orderBy('rombel')->get();
+    $rayons = Rayon::orderBy('rayon')->get();
+    $murids = Murid::latest()->paginate(5);
+    return view('murids.index', compact('murids', 'rombels', 'rayons'))->with('i', (request()->input('page', 1) - 1) * 5);
+}</code></pre>
+      <p>Kode di atas adalah contoh dari Controller pada laravel. Bisa dilihat, kode di atas mengartikan Controller bertugas untuk menampilkan data pada halaman index.</p>
+
       <h2>Kesimpulan</h2>
-      <p>
-        Lagu "The Winner Takes It All" mengajarkan kita untuk selalu berjuang, sepahit apa pun hidup, sekeji apa pun seseorang, sesuatu yang mengikat kita agar tidak maju hanyalah hama yang bisa dibuang jauh-jauh jika kita bersikap bodo amat. Kegagalan dalam percintaan menjadi salah satu contoh sederhana antara pemenang dan pecundang. Ingatlah satu hal, tidak ada pemenang ataupun pecundang, yang ada hanyalah pejuang.
-        <a href="https://youtu.be/Qwjfr_pCZ_w?si=17u67vK6ZsmpGEKX" target="_blank">
-          Link Lagu.
-          <img src="image.png" alt="Thumbnail Youtube from ABBA, The Winner Takes It All" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
-        </a>
+      <p>Intinya, MVC adalah pola arsitektur yang saling membantu satu sama lain. Lagipula, alasan aku menyebutnya pola yang paling matang karena hampir semua jenis aplikasi bisa diselesaikan dengan MVC. Jika ingin pelajari melalui video, kau bisa cek video dari channel Web Dev Simplified.
+      <a href="https://youtu.be/DUg2SWWK18I?si=pkDtgUTTq8U5OUXS" target="_blank">
+        Link ke Video.
+        <img src="thumbnail.png" alt="Thumbnail Youtube from Web Dev Simplified about MVC" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+      </a>
       </p>
     </div>
 
