@@ -241,6 +241,17 @@ const ARTICLES = [
     date: "2026-11-20",
     readTime: "4 min",
     url: "/articles/the-winner-takes-it-all/"
+  },
+  {
+  id: 23,
+    title: "MVC: 3 komponen arsitektur yang paling matang",
+    slug: "model-view-controller",
+    summary: "Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["the winner takes it all", "musik", "abba"],
+    date: "2026-11-27",
+    readTime: "3 min",
+    url: "/articles/model-view-controller/"
   }
 ];
 

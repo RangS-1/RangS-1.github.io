@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MVC: 3 komponen arsitektur yang paling matang — ./RangS Blog</title>
+  <meta name="description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/model-view-controller/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="MVC: 3 komponen arsitektur yang paling matang">
+  <meta property="og:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/model-view-controller/mvc.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MVC: 3 komponen arsitektur yang paling matang">
+  <meta name="twitter:description" content="Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/model-view-controller/mvc.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"MVC: 3 komponen arsitektur yang paling matang",
+    "description":"Penjelasan lengkap tentang MVC dan kenapa disebut arsitektur yang matang.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-11-20",
+    "dateModified":"2026-11-20",
+    "keywords":[
+      "MVC",
+      "Arsitektur",
+      "Coding"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-11-26</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1 class="article-headline">MVC: 3 komponen arsitektur yang paling matang</h1>
+      <p class="article-summary">Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#mvc</span>
+        <span class="tag">#coding</span>
+        <span class="tag">#laravel</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Apa itu MVC?</h2>
+      <p>MVC adalah singkatan dari model, view, controller. 3 Komponen utama untuk membuat kode yang reusable dan mudah untuk dimaintain.</p>
+      <blockquote>
+        "MVC was created as an obvious solution to the general problem of giving users control over their information as seen from multiple perspectives."
+        <br>
+        — Trygve Reenskaug, pencipta pola MVC.
+      </blockquote>
+
+      <h2>Model, View, Controller</h2>
+      <img src="mvc.png" alt="Visualisasi Arsitektur MVC" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>MVC adalah pola arsitektur aplikasi atau perangkat lunak yang terdiri dari 3 komponen utama yaitu Model, View, dan Controller.</p>
+      <p>Untuk artikel ini, aku akan perlihatkan pola arsitektur ini dengan framework laravel.</p>
+
+      <h2>Model</h2>
+      <p>Model merepresentasikan informasi atau data dari aplikasi. Lebih tepatnya, model merepresentasikan tabel dari basis data (database) aplikasi.</p>
+      <p>Model penting untuk menjaga data tetap terorganisir dan konsisten, serta menjaga data tetap sesuai dengan aturan dan logic yang telah didefinisikan. Di laravel, model tersimpan di:</p>
+      <pre><code>app\Models\*.php</code></pre>
+      <p>Coba buka salah satu file pada folder tersebut. Kau mungkin akan melihat bagian seperti:</p>
+      <pre><code>protected $fillable = [
+        'name',
+        'email',
+        'password',
+    ];</code></pre>
+      <p>Kode tersebut mengartikan untuk memanipulasi data dengan nama table name, email, dan password. Jadi, bisa dibilang Model bertugas untuk semua hal yang memerlukan interaksi dengan View</p>
+
+      <h2>View</h2>
+      <p>Dalam MVC, View adalah segala hal yang dilihat oleh pengguna akhir seperti UI/UX, form, dan lain-lain. </p>
+      <p>View biasanya dipisahkan menjadi komponen-komponen yang bisa dipakai ulang oleh berbagai bagian aplikasi. Jika di laravel, kau mungkin tak asing dengan command:</p>
+	    <pre><code>@extends('layout')</code></pre>
+      <p>Nah, itu adalah salah satu contoh di laravel untuk membuat komponen-komponen yang reusable. Jika di laravel, komponen View berada di folder:</p>
+      <pre><code>resources/views/*.blade.php</code></pre>
+
+      <h2>Controller</h2>
+      <p>Setelah membuat Model dan View, mereka berdua belum bisa berkomunikasi satu sama lain, sehingga mereka membutuhkan otak yang disebut sebagai Controller</p>
+      <p>Controller adalah otak yang berfungsi untuk menjadi perantara antara input dari pengguna, mengatur alur sebuah proses, serta menghubungkan Model dengan View.</p>
+      <pre><code>public function index():View
+{
+    $rombels = Rombel::orderBy('rombel')->get();
+    $rayons = Rayon::orderBy('rayon')->get();
+    $murids = Murid::latest()->paginate(5);
+    return view('murids.index', compact('murids', 'rombels', 'rayons'))->with('i', (request()->input('page', 1) - 1) * 5);
+}</code></pre>
+      <p>Kode di atas adalah contoh dari Controller pada laravel. Bisa dilihat, kode di atas mengartikan Controller bertugas untuk menampilkan data pada halaman index.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Intinya, MVC adalah pola arsitektur yang saling membantu satu sama lain. Lagipula, alasan aku menyebutnya pola yang paling matang karena hampir semua jenis aplikasi bisa diselesaikan dengan MVC. Jika ingin pelajari melalui video, kau bisa cek video dari channel Web Dev Simplified.
+      <a href="https://youtu.be/DUg2SWWK18I?si=pkDtgUTTq8U5OUXS" target="_blank">
+        Link ke Video.
+        <img src="thumbnail.png" alt="Thumbnail Youtube from Web Dev Simplified about MVC" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+      </a>
+      </p>
+    </div>
+
+    <div class="article-nav-row">
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'model-view-controller')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>
