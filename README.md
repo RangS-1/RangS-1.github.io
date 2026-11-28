@@ -3,7 +3,7 @@
 This project uses different licenses depending on the type of content.
 
 ### 1. Articles — CC BY-SA 4.0
-All articles, written content, and educational materials located in the `pages/` directory are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** license.
+All articles, written content, and educational materials located in the `articles/` directory are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** license.
 
 You are free to share and adapt the material for any purpose, including commercially, provided that you:
 * Give appropriate credit to the original author.
