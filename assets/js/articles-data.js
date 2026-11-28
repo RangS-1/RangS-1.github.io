@@ -248,10 +248,21 @@ const ARTICLES = [
     slug: "model-view-controller",
     summary: "Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.",
     category: "technology",
-    tags: ["the winner takes it all", "musik", "abba"],
+    tags: ["mvc", "coding", "arsitektur"],
     date: "2026-11-27",
     readTime: "3 min",
     url: "/articles/model-view-controller/"
+  },
+  {
+  id: 24,
+    title: "Lisensi Open Source: Aturan resmi dari OSI",
+    slug: "lisensi-open-source",
+    summary: "Apa itu Lisensi? Kenapa sangat penting dalam ekosistem Open Source? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["OSI", "open source", "lisensi"],
+    date: "2026-11-28",
+    readTime: "5 min",
+    url: "/articles/lisensi-open-source/"
   }
 ];
 
