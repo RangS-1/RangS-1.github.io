@@ -80,6 +80,16 @@ const ARTS = [
     reference: "none"
   },
   {
+    id: 9,
+    artName: "Fish & Umbrella",
+    date: "2026-11-4",
+    time: "1 Jam 32 Menit",
+    image: "images/november-2026/fish-and-umbrella.jpeg",
+    type: "Abstract",
+    description: "Seriusan gabut",
+    reference: "none"
+  },
+  {
     id: 10,
     artName: "The Rook",
     date: "2026-11-10",
@@ -118,5 +128,25 @@ const ARTS = [
     type: "Character",
     description: "Sebenarnya aku ingin menyelesaikan gambar ini pada bulan oktober 2026. Karakter ini dari serial animasi berjudul X!Tale dan Underverse. Bisa dibilang jadi karakter utamanya. Saat gambar ini dibuat, pengembangan karakter ini agak ambigu saat aku menonton animasinya. BTW, klik tombol referensi untuk menonton seriesnya.",
     reference: "https://youtu.be/iGdb18DfWMg?si=NyKC-AbHDBI2gDfl"
+  },
+  {
+    id: 14,
+    artName: "A Little Candle",
+    date: "2026-11-30",
+    time: "13 Menit",
+    image: "images/november-2026/last-candle.jpeg",
+    type: "Abstract",
+    description: "Lilin kecil dengan daun sebagai sumbunya adalah simbol dari seorang botani (ahli tanaman) yang rela membakar dirinya sendiri untuk mengisi kegelapan meskipun hanya sebentar.",
+    reference: "none"
+  },
+  {
+    id: 15,
+    artName: "Rainbow Background",
+    date: "2026-11-30",
+    time: "3 Menit",
+    image: "images/november-2026/rainbow-background.jpeg",
+    type: "Abstract",
+    description: "Hanya wallpaper abstrak.",
+    reference: "none"
   }
 ];
