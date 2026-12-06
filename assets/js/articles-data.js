@@ -263,6 +263,17 @@ const ARTICLES = [
     date: "2026-11-28",
     readTime: "5 min",
     url: "/articles/lisensi-open-source/"
+  },
+  {
+  id: 25,
+    title: "HTML: Sang fondasi website",
+    slug: "html-sang-fondasi-website",
+    summary: "Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["html", "web development", "fondasi"],
+    date: "2026-11-28",
+    readTime: "5 min",
+    url: "/articles/html-sang-fondasi-website/"
   }
 ];
 

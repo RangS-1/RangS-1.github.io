@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML: Sang fondasi website — ./RangS Blog</title>
+  <meta name="description" content="Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/html-sang-fondasi-website/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="HTML: Sang fondasi website">
+  <meta property="og:description" content="Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/html-sang-fondasi-website/image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HTML: Sang fondasi website">
+  <meta name="twitter:description" content="Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/html-sang-fondasi-website/image.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"HTML: Sang fondasi website",
+    "description":"Penjelasan lengkap tentang HTML seperti sejarah hingga penggunaannya pada dunia internet.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-12-06",
+    "dateModified":"2026-12-06",
+    "keywords":[
+      "HTML",
+      "web development",
+      "fondasi"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-11-28</span>
+        <span>·</span>
+        <span>5 min read</span>
+      </div>
+      <h1 class="article-headline">HTML: Sang fondasi website</h1>
+      <p class="article-summary">Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#lisensi</span>
+        <span class="tag">#OSI</span>
+        <span class="tag">#open source</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Apa itu HTML?</h2>
+      <p>HTML atau hypertext markup language adalah bahasa markup standar yang digunakan untuk menyusun struktur dari halaman web.</p>
+      <blockquote>
+        "If you use the original World Wide Web program, you never see a URL or have to deal with HTML. That was a surprise to me - that people were prepared to painstakingly write HTML."
+        <br>
+        — Tim berners-lee, pencipta world wide web.
+      </blockquote>
+
+      <h2>HyperText Markup Language</h2>
+      <img src="image.png" alt="Logo Open Source Initiative atau OSI" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Tim berners-lee yang saat itu berada di CERN (Conseil Européen pour la Recherche Nucléaire) mengusulkan adanya sistem markup untuk menampilkan konten ke website, sehingga html pun muncul.</p>
+      <p>HTML dikembangkan pada tahun 1990 hingga 1991. Lalu pada tahun 1993, HTML mulai digunakan secara publik.</p>
+
+      <h2>Cara menggunakan HTML</h2>
+      <p>Untuk mulai menggunakan HTML, kau perlu membuat file dengan akhiran html, misalnya:</p>
+      <pre>index.html</pre>
+      <p>Lalu coba buka file tersebut di browser seperti Google Chrome, Firefox, atau Safari, nanti akan ada halaman kosong tanpa apa-apa.</p>
+      <p>Setelah membuat file tersebut, bukalah dengan text editor yang biasa kau gunakan, entah itu notepad, vscode, atau apapun itu. Setelahnya, coba masukkan kode berikut:</p>
+      <pre><code>&lt;h1&gt;Namamu&lt;/h1&gt;</code></pre>
+      <p>Setelah save file, buka kembali browser dan refresh, akan ada tulisan sesuai dengan yang kau ketik pada file tersebut. Selamat, kau baru saja buat halaman pertama.</p>
+      <p>Jadi, apa yang terjadi? begini, html memiliki cara penulisannya sendiri yaitu dengan tag pembuka dan tag penutup. h1 adalah salah satu dari tag html, lalu apapun di dalam tag tersebut adalah konten. Contoh:</p>
+      <pre><code>&lt;tag-pembuka&gt;Konten&lt;/tag-penutup&gt;</code></pre>
+      <p>Ingat kalau tag penutup harus ada "/", kalau tidak, maka akan dianggap tag pembuka.</p>
+
+      <h2>Cheatsheet HTML</h2>
+      <p>Berikut adalah tag-tag yang ada di html</p>
+      <pre><code>&lt;!--Struktur Utama--&gt;
+&lt;html&gt;    Pembuka html
+&lt;head&gt;    Bagian kepala html
+&lt;meta&gt;    Metadata dari file html
+&lt;body&gt;    Bagian tubuh html
+&lt;main&gt;    Konten utama
+&lt;footer&gt;  Bagian kaki html
+
+&lt;!--Judul--&gt;
+&lt;h1&gt;      Teks judul
+&lt;h2&gt;      Teks subjudul
+&lt;h3&gt;      Teks subjudul lainnya
+&lt;h4&gt;      Sama lebih kecil
+&lt;h5&gt;      Lebih kecil dari h4
+&lt;h6&gt;      Lebih kecil dari h5
+
+&lt;!--Penulisan--&gt;
+&lt;p&gt;       Teks paragraf
+&lt;ol&gt;      List berurutan
+&lt;ul&gt;      List tidak berurutan
+&lt;li&gt;      Konten list nya
+&lt;pre&gt;     Membuat teks sesuai dengan cara penulisannya
+&lt;code&gt;    Konten dianggap sebagai kode
+&lt;article&gt; Konten artikel
+
+&lt;!--Lainnya--&gt;
+&lt;title&gt;   Judul website, bukan judul konten
+&lt;img&gt;     Menampilkan gambar
+&lt;div&gt;     Membuat bagian kode sebagai divisi
+&lt;script&gt;  Menambahkan kode javascript untuk interaksi ke html
+&lt;style&gt;   Menambahkan style atau gaya ke tag html</code></pre>
+      <p>Oh, dan satu lagi, untuk penggunaan file html secara default, kau bisa mengetik tanda ! di vscode lalu klik enter, maka akan muncul otomatis html defaultnya, kira-kira seperti ini:</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  ...
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+      
+      <h2>Lisensi Permisif</h2>
+      <p>Lisensi Permisif adalah jenis Lisensi yang fleksibel dan memperbolehkan siapa saja untuk menggunakan, memodifikasi, mendistribusikan, bahkan menjadikannya sebagai produk komersial tertutup sekalipun juga bisa. Beberapa contoh dari Lisensi Permisif adalah:</p>
+      <ol>
+        <li>MIT License</li>
+        <li>Apache License (v2.0)</li>
+        <li>BSD License</li>
+        <li>The Unlicense</li>
+      </ol>
+      <p>Saking fleksibelnya Lisensi Permisif, Apple bahkan menggunakan beberapa kode dari Berkeley Software Distribution sebagai fondasi inti untuk menciptakan Darwin yang kini menopang banyak hardware Apple seperti MacOS, iOS, iPadOS, watchOS, dan tvOS.</p>
+      
+      <h2>Lisensi Copyleft</h2>
+      <p>Lisensi ini bertugas untuk menjaga perangkat lunak beserta turunannya agar tetap bersifat open source. Jika kau menggunakan project dengan lisensi ini, maka projectmu harus tetap bersifat open source alias sumbernya terbuka. Beberapa contoh dari Lisensi ini antara lain:</p>
+      <ol>
+        <li>GNU General Public License (GPL)</li>
+        <li>GNU Lesser General Public License (LGPL)</li>
+        <li>Mozilla Public License (MPL)</li>
+      </ol>
+      <p>Ini juga menjadi salah satu alasan Apple memilih BSD dibanding Linux. Seperti yang kita tahu, Apple mengontrol semua ekosistemnya entah itu dari hardware ataupun software. Jika Apple menggunakan Linux, maka kode sumber perangkat Apple seperti MacOS dan lainnya harus bersifat open source.</p>
+
+      <h2>Apakah boleh menggunakan Lisensi Open Source?</h2>
+      <p>Tentu saja, kau bisa menggunakan lisensi manapun jika membuat project. Tetapi dengan catatan, kau sedikit mengerti dengan lisensi yang kau gunakan. Kalau tidak salah ada influencer indonesia yang terlibat masalah karena tidak mengerti lisensi open source, aku lupa namanya, tapi katanya masalahnya sudah selesai.</p>
+      <p>Jangan main-main jika melanggar ketentuan project open source, meski bukan furry, komunitas open source bisa sangat solid jika terjadi masalah dalam ekosistem mereka. Salah satu contohnya seperti Gugatan Lisensi GPL BusyBox pada tahun 2007.</p>
+      
+      <h2>Kesimpulan</h2>
+      <p>Intinya adalah Lisensi menjadi aturan dalam distribusi dan ekosistem open source. Jika kau ingin pelajari lebih lanjut, bisa cek video berikut:
+      <a href="https://youtu.be/UMIG4KnM8xw?si=ps3FhZnOZCZGbhQd" target="_blank">
+        Link ke Video.
+        <img src="thumbnail.png" alt="Thumbnail Youtube from The Linux Experiment about License" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+      </a>
+      </p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="dark"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'html-sang-fondasi-website')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>
