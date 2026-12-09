@@ -274,6 +274,17 @@ const ARTICLES = [
     date: "2026-11-28",
     readTime: "5 min",
     url: "/articles/html-sang-fondasi-website/"
+  },
+  {
+  id: 26,
+    title: "OmniBox: Fitur paling efisiean dari sebuah browser",
+    slug: "omnibox-pada-browser",
+    summary: "Apa itu OmniBox? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["omnibox", "browser", "fitur"],
+    date: "2026-11-28",
+    readTime: "5 min",
+    url: "/articles/omnibox-pada-browser/"
   }
 ];
 
