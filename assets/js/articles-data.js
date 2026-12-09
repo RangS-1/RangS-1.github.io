@@ -277,7 +277,7 @@ const ARTICLES = [
   },
   {
   id: 26,
-    title: "OmniBox: Fitur paling efisiean dari sebuah browser",
+    title: "OmniBox: Fitur paling efisien dari sebuah browser",
     slug: "omnibox-pada-browser",
     summary: "Apa itu OmniBox? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
     category: "technology",
@@ -296,6 +296,17 @@ const ARTICLES = [
     date: "2026-12-09",
     readTime: "6 min",
     url: "/articles/css-sebagai-seni/"
+  },
+  {
+  id: 28,
+    title: "Touch Typing: Belajar mengetik tanpa melihat keyboard",
+    slug: "belajar-touch-typing",
+    summary: "Apa itu Touch Typing? Bagaimana cara melakukannya secara efisien? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["touch typing", "productivity", "skills"],
+    date: "2026-12-09",
+    readTime: "5 min",
+    url: "/articles/belajar-touch-typing/"
   }
 ];
 
