@@ -285,6 +285,17 @@ const ARTICLES = [
     date: "2026-12-09",
     readTime: "4 min",
     url: "/articles/omnibox-pada-browser/"
+  },
+  {
+  id: 27,
+    title: "CSS: Seni mendesain website",
+    slug: "css-sebagai-seni",
+    summary: "Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["css", "web development", "desain"],
+    date: "2026-12-09",
+    readTime: "6 min",
+    url: "/articles/css-sebagai-seni/"
   }
 ];
 

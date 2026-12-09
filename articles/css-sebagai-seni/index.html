@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS: Seni mendesain website — ./RangS Blog</title>
+  <meta name="description" content="Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/css-sebagai-seni/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="CSS: Seni mendesain website">
+  <meta property="og:description" content="Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/css-sebagai-seni/image.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CSS: Seni mendesain website">
+  <meta name="twitter:description" content="Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/css-sebagai-seni/image.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"CSS: Seni mendesain website",
+    "description":"Penjelasan lengkap tentang CSS seperti sejarah hingga penggunaannya pada dunia internet.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-12-06",
+    "dateModified":"2026-12-06",
+    "keywords":[
+      "CSS",
+      "web development",
+      "desain"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-12-09</span>
+        <span>·</span>
+        <span>6 min read</span>
+      </div>
+      <h1 class="article-headline">CSS: Seni mendesain website</h1>
+      <p class="article-summary">Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#lisensi</span>
+        <span class="tag">#OSI</span>
+        <span class="tag">#open source</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Apa itu CSS?</h2>
+      <p>CSS atau Cascading Style Sheets adalah bahasa yang digunakan untuk mendesain tampilan dari sebuah UI/User Interface.</p>
+      <blockquote>
+        "What is a good standard?"
+        <br>
+        — Bert Bos, pencipta CSS.
+      </blockquote>
+
+      <h2>Cascading Style Sheets</h2>
+      <img src="image.png" alt="Logo Open Source Initiative atau OSI" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Cascading Style Sheets (CSS) adalah bahasa yang digunakan untuk mendesain tampilan dari sebuah UI/User Interface. Ia berperan besar dalam segala hal yang berkaitan dengan UI. Tapi, apa kau tahu kalau CSS bisa digunakan oleh bahasa pemrograman lain?</p>
+      <p>Contoh paling jelas dari CSS adalah penggunaan dalam desain web yang memungkinkan pemisahan antara struktur HTML dan tampilan visual. Lalu mengenai bahasa pemrograman lain, CSS bisa digunakan untuk desain UI aplikasi desktop terutama yang menggunakan PyQt, hanya saja di PyQt namanya bukan QSS melainkan QSS.</p>
+      <p>File CSS biasanya memiliki ekstensi .css. </p>
+      
+      <h2>Penulisan CSS</h2>
+      <p>CSS bisa digunakan dengan 3 cara, yaitu:</p>
+      <ol>
+        <li>Inline CSS, yaitu menulis kode CSS langsung di tag HTML.</li>
+        <li>Internal CSS, yaitu menulis kode CSS di dalam tag <code>&lt;style&gt;</code> di dalam file HTML.</li>
+        <li>External CSS, yaitu menulis kode CSS di file terpisah dengan ekstensi .css.</li>
+      </ol>
+      <p>Kita mulai dari Inline CSS. Inline CSS adalah kode CSS yang ditulis langsung di tag HTML. Oh ya, aku hampir lupa kalau kau perlu memahami setidaknya konsep dasar dan penulisan HTML, kau bisa kunjungi artikel berikut untuk mempelajari HTML:</p>
+      <p>Baca Juga: <a href="../css-sebagai-senihtml-sang-fondasi-website/" target="_blank">HTML: Sang fondasi website</a></p>
+      <p>Setelah paham dengan html, kau pasti tahu kalau html menggunakan tag awalan dan tag akhiran. Nah, kau bisa tambahkan atribut:</p>
+      <pre><code>&lt;h1 style="color: blue;"&gt;Ini adalah judul&lt;/h1&gt;</code></pre>
+      <p>Setelahnya, kau tinggal buka file html tersebut dan langsung terlihat perubahaannya yaitu teks "Ini adalah judul" berubah menjadi warna biru.</p>
+      <p>Lanjut, yang kedua adalah Internal CSS. Internal CSS adalah kode CSS yang ditulis di dalam tag <code>&lt;style&gt;</code> di dalam file HTML. Tag tersebut ditaruh di dalam tag <code>&lt;head&gt;</code>:</p>
+      <pre><code>&lt;head&gt;
+  &lt;style&gt;
+    h1 {
+      color: blue;
+    }
+  &lt;/style&gt;
+&lt;/head&gt;</code></pre>
+      <p>Fungsinya sama saja, lalu yang ketiga adalah External CSS. External CSS adalah kode CSS yang ditulis di file terpisah dengan ekstensi .css. Buat file dengan nama style.css dan buat berada di samping file htmlnya, misal:</p>
+      <pre>index.html
+style.css</pre>
+      <p>Lalu di dalam file html, kau bisa menambahkan tag <code>&lt;link&gt;</code> di dalam tag <code>&lt;head&gt;</code>:</p>
+      <pre><code>&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;</code></pre>
+      <p>Setelah itu, kau bisa menulis kode CSS di dalam file style.css seperti sebelumnya.
+      <p>Baca Juga: <a href="../debugging-dalam-programming/" target="_blank">Debugging: kemampuan memahami masalah dengan logika</a></p>
+
+      <h2>Penulisan CSS</h2>
+      <p>CSS ditulis dengan struktur yang terdiri dari selector dan declaration:</p>
+      <pre><code>selector {
+  property: value;
+}</code></pre>
+      <p>Seperti sebelumnya, kau mengambil tag h1 lalu menambah properti color dengan value biru. Yang kode ini nih:</p>
+      <pre><code>h1 {
+  color: blue;
+}</code></pre>
+      <p></p>
+      <p>Selector adalah elemen HTML yang ingin diberi gaya, sedangkan declaration adalah aturan yang menentukan tampilan elemen tersebut.</p>
+
+      <h2>Cheatsheet CSS</h2>
+      <p>Berikut adalah properti yang ada pada CSS:</p>
+      <pre><code>/* Font */
+font-family: Arial, sans-serif; /* Mengatur jenis font */
+font-size: 16px; /* Mengatur ukuran font */
+
+/* Warna */
+color: #333; /* Mengatur warna teks */
+background-color: #f0f0f0; /* Mengatur warna latar belakang */
+
+/* Margin dan Padding */
+margin: 10px; /* Mengatur jarak di luar elemen */
+padding: 10px; /* Mengatur jarak di dalam elemen */
+
+/* Border */
+border: 1px solid #ccc; /* Mengatur garis tepi elemen */
+border-radius: 5px; /* Mengatur sudut melengkung pada elemen */
+border-width: 2px; /* Mengatur ketebalan garis tepi */
+
+/* Display dan Positioning */
+display: block; /* Mengatur elemen sebagai blok */
+display: inline; /* Mengatur elemen sebagai inline */
+position: relative; /* Mengatur posisi relatif terhadap elemen induk */
+position: absolute; /* Mengatur posisi absolut terhadap elemen induk */</code></pre>
+      <p>Sebenarnya, CSS masih memiliki banyak properti, tapi yang paling penting dari css menurutku adalah :root. contoh:</p>
+      <pre><code>:root {
+  --primary-color: #3498db; /* Warna utama */
+  --secondary-color: #2ecc71; /* Warna sekunder */
+  --font-family: 'Arial', sans-serif; /* Jenis font */
+  --font-size: 16px; /* Ukuran font */
+  --border-radius: 5px; /* Sudut melengkung */
+  --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Bayangan kotak */
+}</code></pre>
+      <p>Dengan menggunakan <code>:root</code>, kita bisa mendefinisikan variabel CSS yang dapat digunakan di seluruh dokumen. Variabel ini memudahkan kita untuk mengubah nilai properti secara konsisten di seluruh halaman web. Misalnya, jika kita ingin mengubah warna utama, kita hanya perlu mengubah nilai <code>--primary-color</code> di <code>:root</code> dan semua elemen yang menggunakan variabel tersebut akan otomatis diperbarui. Ini sangat berguna untuk menjaga konsistensi desain dan mempermudah pemeliharaan kode.</p>
+      <p>Selain itu, CSS juga memiliki konsep "cascading" yang berarti aturan yang lebih spesifik akan mengesampingkan aturan yang lebih umum. Misalnya, jika kita memiliki aturan untuk semua <code>h1</code> dan aturan khusus untuk <code>h1</code> dengan kelas tertentu, aturan khusus akan diterapkan pada elemen tersebut. Ini memungkinkan kita untuk mengatur gaya dengan fleksibilitas dan kontrol yang lebih besar.</p>
+      
+      <h2>Apakah termasuk kedalam bahasa pemrograman?</h2>
+      <p>Seperti HTML, CSS bukanlah bahasa pemrograman karena tidak bisa menjalankan logika.</p>
+      <p>Baca Juga: <a href="../bahasa-pemrograman-javascript/" target="_blank">Javascript: Bahasa pemrograman dengan ekosistem terluas</a></p>
+      
+      <h2>Kesimpulan</h2>
+      <p>CSS adalah bahasa yang digunakan untuk mendesain tampilan dari sebuah UI/User Interface. Ia berperan besar dalam segala hal yang berkaitan dengan UI. Kau bisa cek video berikut jika ingin mempelajari lebih dalam tentang CSS:
+      <a href="https://youtu.be/wRNinF7YQqQ?si=Xc1QaXM840Et3L2y" target="_blank">
+        Link ke Video.
+        <img src="thumbnail.png" alt="Thumbnail Youtube from Bro Code about Learning CSS" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+      </a>
+      </p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'css-sebagai-seni')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>
