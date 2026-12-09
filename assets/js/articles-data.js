@@ -271,7 +271,7 @@ const ARTICLES = [
     summary: "Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
     category: "technology",
     tags: ["html", "web development", "fondasi"],
-    date: "2026-11-28",
+    date: "2026-12-06",
     readTime: "5 min",
     url: "/articles/html-sang-fondasi-website/"
   },
@@ -282,8 +282,8 @@ const ARTICLES = [
     summary: "Apa itu OmniBox? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
     category: "technology",
     tags: ["omnibox", "browser", "fitur"],
-    date: "2026-11-28",
-    readTime: "5 min",
+    date: "2026-12-09",
+    readTime: "4 min",
     url: "/articles/omnibox-pada-browser/"
   }
 ];
