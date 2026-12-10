@@ -307,6 +307,17 @@ const ARTICLES = [
     date: "2026-12-09",
     readTime: "5 min",
     url: "/articles/belajar-touch-typing/"
+  },
+  {
+  id: 29,
+    title: "SEO: Berusaha diketahui oleh mesin pencari",
+    slug: "search-engine-optimization",
+    summary: "Apa itu SEO? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["seo", "search engine", "optimization"],
+    date: "2026-12-10",
+    readTime: "5 min",
+    url: "/articles/search-engine-optimization/"
   }
 ];
 

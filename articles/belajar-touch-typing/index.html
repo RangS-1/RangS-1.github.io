@@ -190,7 +190,7 @@
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       if (typeof ARTICLES === 'undefined') return;
-      const related = ARTICLES.filter(a => a.slug !== 'css-sebagai-seni')
+      const related = ARTICLES.filter(a => a.slug !== 'search-engine-optimization')
         .sort(() => Math.random() - 0.5).slice(0, 4);
       const container = document.getElementById('relatedList');
       related.forEach(article => {
