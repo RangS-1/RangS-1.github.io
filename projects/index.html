@@ -114,72 +114,7 @@
     <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
   </footer>
 
-  <script src="../assets/js/projects-data.js"></script>
-  <script>
-    const projectsList = document.getElementById('projectsList');
-
-    PROJECT_CATEGORIES.forEach(category => {
-      const categoryProjects = PROJECTS
-        .filter(project => project.projectCategory === category.value)
-        .sort((a, b) => b.id - a.id);
-      const heading = document.createElement('div');
-      heading.className = 'section-heading';
-      heading.textContent = `${category.label} · `;
-      const count = document.createElement('span');
-      count.className = 'count';
-      count.textContent = categoryProjects.length;
-      heading.appendChild(count);
-      projectsList.appendChild(heading);
-
-      const grid = document.createElement('div');
-      grid.className = 'projects-grid';
-      categoryProjects.forEach(project => {
-        const card = document.createElement('div');
-        card.className = `project-card${project.projectCategory === 'in-progress' ? ' in-progress' : ''}`;
-
-        const header = document.createElement('div');
-        header.className = 'project-card-header';
-        const name = document.createElement('div');
-        name.className = 'project-name';
-        const nameLink = document.createElement('a');
-        nameLink.href = project.githubLink;
-        nameLink.target = '_blank';
-        nameLink.rel = 'noopener';
-        nameLink.textContent = project.projectName;
-        name.appendChild(nameLink);
-        const year = document.createElement('div');
-        year.className = 'project-year';
-        year.textContent = project.year;
-        header.append(name, year);
-        card.appendChild(header);
-
-        const description = document.createElement('p');
-        description.className = 'project-desc';
-        description.textContent = project.description;
-        card.appendChild(description);
-
-        const tags = document.createElement('div');
-        tags.className = 'project-tags';
-        project.language.split(',').forEach(language => {
-          const tag = document.createElement('span');
-          tag.className = 'tag';
-          tag.textContent = language.trim();
-          tags.appendChild(tag);
-        });
-        card.appendChild(tags);
-
-        const projectLink = document.createElement('a');
-        projectLink.href = project.githubLink;
-        projectLink.target = '_blank';
-        projectLink.rel = 'noopener';
-        projectLink.className = 'project-link';
-        projectLink.textContent = project.githubLink.replace('https://', '');
-        card.appendChild(projectLink);
-        grid.appendChild(card);
-      });
-      projectsList.appendChild(grid);
-    });
-  </script>
+  <script src="../assets/js/projects-data.js"></script>    
   <script src="../assets/js/main.js"></script>
 </body>
 </html>
