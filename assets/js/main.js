@@ -290,7 +290,28 @@ function updateArtsImageTransform() {
   const imgEl = document.getElementById('lbImg');
   if (imgEl) {
     const imagePanel = document.getElementById('lbImagePanel');
-    const isQuarterTurn = artsImageRotation % 180 !== 0;
+    const isQuarterTurn = Math.abs(artsImageRotation % 180) === 90;
+    if (imagePanel && imgEl.naturalWidth && imgEl.naturalHeight) {
+      const ratio = isQuarterTurn
+        ? imgEl.naturalHeight / imgEl.naturalWidth
+        : imgEl.naturalWidth / imgEl.naturalHeight;
+      imagePanel.style.setProperty('--arts-image-ratio', ratio);
+
+      const lightboxContent = imagePanel.closest('.arts-lightbox-content');
+      if (lightboxContent) {
+        if (window.matchMedia('(max-width: 700px)').matches) {
+          lightboxContent.style.width = '';
+        } else {
+          const imageColumnShare = 0.95 / (0.95 + 1.05);
+          const maxWidth = Math.min(
+            1100,
+            window.innerWidth - 48,
+            (window.innerHeight - 48) * ratio / imageColumnShare
+          );
+          lightboxContent.style.width = `${maxWidth}px`;
+        }
+      }
+    }
     if (isQuarterTurn && imagePanel?.clientWidth && imagePanel.clientHeight) {
       imgEl.style.width = `${imagePanel.clientHeight}px`;
       imgEl.style.height = `${imagePanel.clientWidth}px`;
@@ -388,6 +409,7 @@ function openArtDetailLightbox(art) {
 
   lb.classList.add('open');
   document.body.style.overflow = 'hidden';
+  updateArtsImageTransform();
 }
 
 function closeLightboxArts() {
@@ -412,9 +434,10 @@ function initArts() {
     const imagePanel = document.getElementById('lbImagePanel');
     const rotateButton = document.getElementById('lbRotate');
     const zoomButton = document.getElementById('lbZoom');
+    const imgEl = document.getElementById('lbImg');
 
     rotateButton?.addEventListener('click', () => {
-      artsImageRotation = (artsImageRotation + 90) % 360;
+      artsImageRotation += 90;
       updateArtsImageTransform();
     });
 
@@ -434,6 +457,7 @@ function initArts() {
       updateArtsImageTransform();
     }, { passive: false });
 
+    imgEl?.addEventListener('load', updateArtsImageTransform);
     window.addEventListener('resize', updateArtsImageTransform);
 
     lb.addEventListener('click', (e) => {
