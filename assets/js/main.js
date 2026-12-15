@@ -282,9 +282,46 @@ function parseArtDateInfo(dateStr) {
   return { key: '0000-00', label: 'Lainnya', formatted: dateStr };
 }
 
+let artsImageRotation = 0;
+let artsImageZoom = 1;
+let artsZoomMode = false;
+
+function updateArtsImageTransform() {
+  const imgEl = document.getElementById('lbImg');
+  if (imgEl) {
+    const imagePanel = document.getElementById('lbImagePanel');
+    const isQuarterTurn = artsImageRotation % 180 !== 0;
+    if (isQuarterTurn && imagePanel?.clientWidth && imagePanel.clientHeight) {
+      imgEl.style.width = `${imagePanel.clientHeight}px`;
+      imgEl.style.height = `${imagePanel.clientWidth}px`;
+    } else {
+      imgEl.style.width = '100%';
+      imgEl.style.height = '100%';
+    }
+    imgEl.style.transform = `rotate(${artsImageRotation}deg) scale(${artsImageZoom})`;
+  }
+}
+
+function resetArtsImageView() {
+  artsImageRotation = 0;
+  artsImageZoom = 1;
+  artsZoomMode = false;
+  updateArtsImageTransform();
+
+  const imagePanel = document.getElementById('lbImagePanel');
+  const zoomButton = document.getElementById('lbZoom');
+  if (imagePanel) imagePanel.classList.remove('zoom-mode');
+  if (zoomButton) {
+    zoomButton.setAttribute('aria-pressed', 'false');
+    zoomButton.setAttribute('aria-label', 'Aktifkan mode zoom');
+  }
+}
+
 function openArtDetailLightbox(art) {
   const lb = document.getElementById('lightbox');
   if (!lb) return;
+
+  resetArtsImageView();
 
   const artName = art.artName || art['art-name'] || 'Tanpa Judul';
   const type = art.type || '';
@@ -358,6 +395,7 @@ function closeLightboxArts() {
   if (lb) {
     lb.classList.remove('open');
     document.body.style.overflow = '';
+    resetArtsImageView();
   }
 }
 
@@ -371,6 +409,33 @@ function initArts() {
   const lb = document.getElementById('lightbox');
   if (lb && !lb.dataset.listenersBound) {
     lb.dataset.listenersBound = 'true';
+    const imagePanel = document.getElementById('lbImagePanel');
+    const rotateButton = document.getElementById('lbRotate');
+    const zoomButton = document.getElementById('lbZoom');
+
+    rotateButton?.addEventListener('click', () => {
+      artsImageRotation = (artsImageRotation + 90) % 360;
+      updateArtsImageTransform();
+    });
+
+    zoomButton?.addEventListener('click', () => {
+      artsZoomMode = !artsZoomMode;
+      if (!artsZoomMode) artsImageZoom = 1;
+      imagePanel?.classList.toggle('zoom-mode', artsZoomMode);
+      zoomButton.setAttribute('aria-pressed', String(artsZoomMode));
+      zoomButton.setAttribute('aria-label', artsZoomMode ? 'Nonaktifkan mode zoom' : 'Aktifkan mode zoom');
+      updateArtsImageTransform();
+    });
+
+    imagePanel?.addEventListener('wheel', (e) => {
+      if (!artsZoomMode) return;
+      e.preventDefault();
+      artsImageZoom = Math.min(5, Math.max(1, artsImageZoom * (e.deltaY < 0 ? 1.1 : 1 / 1.1)));
+      updateArtsImageTransform();
+    }, { passive: false });
+
+    window.addEventListener('resize', updateArtsImageTransform);
+
     lb.addEventListener('click', (e) => {
       if (e.target === lb) closeLightboxArts();
     });
