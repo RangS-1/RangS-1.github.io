@@ -1125,6 +1125,19 @@ ul, ol {
   cursor: zoom-in;
 }
 
+.arts-lightbox-image-panel.zoom-mode.zoomed .arts-lightbox-img {
+  cursor: grab;
+}
+
+.arts-lightbox-image-panel.zoom-mode.zoomed {
+  touch-action: none;
+}
+
+.arts-lightbox-image-panel.is-dragging .arts-lightbox-img {
+  cursor: grabbing;
+  transition: none;
+}
+
 .arts-lightbox-controls {
   position: absolute;
   bottom: 18px;

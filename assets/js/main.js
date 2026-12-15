@@ -285,6 +285,23 @@ function parseArtDateInfo(dateStr) {
 let artsImageRotation = 0;
 let artsImageZoom = 1;
 let artsZoomMode = false;
+let artsImagePanX = 0;
+let artsImagePanY = 0;
+
+function constrainArtsImagePan() {
+  const imagePanel = document.getElementById('lbImagePanel');
+  if (!imagePanel || artsImageZoom <= 1.000001) {
+    artsImageZoom = 1;
+    artsImagePanX = 0;
+    artsImagePanY = 0;
+    return;
+  }
+
+  const maxPanX = imagePanel.clientWidth * (artsImageZoom - 1) / 2;
+  const maxPanY = imagePanel.clientHeight * (artsImageZoom - 1) / 2;
+  artsImagePanX = Math.min(maxPanX, Math.max(-maxPanX, artsImagePanX));
+  artsImagePanY = Math.min(maxPanY, Math.max(-maxPanY, artsImagePanY));
+}
 
 function updateArtsImageTransform() {
   const imgEl = document.getElementById('lbImg');
@@ -319,7 +336,9 @@ function updateArtsImageTransform() {
       imgEl.style.width = '100%';
       imgEl.style.height = '100%';
     }
-    imgEl.style.transform = `rotate(${artsImageRotation}deg) scale(${artsImageZoom})`;
+    constrainArtsImagePan();
+    imagePanel?.classList.toggle('zoomed', artsZoomMode && artsImageZoom > 1);
+    imgEl.style.transform = `translate(${artsImagePanX}px, ${artsImagePanY}px) rotate(${artsImageRotation}deg) scale(${artsImageZoom})`;
   }
 }
 
@@ -327,11 +346,13 @@ function resetArtsImageView() {
   artsImageRotation = 0;
   artsImageZoom = 1;
   artsZoomMode = false;
+  artsImagePanX = 0;
+  artsImagePanY = 0;
   updateArtsImageTransform();
 
   const imagePanel = document.getElementById('lbImagePanel');
   const zoomButton = document.getElementById('lbZoom');
-  if (imagePanel) imagePanel.classList.remove('zoom-mode');
+  if (imagePanel) imagePanel.classList.remove('zoom-mode', 'zoomed', 'is-dragging');
   if (zoomButton) {
     zoomButton.setAttribute('aria-pressed', 'false');
     zoomButton.setAttribute('aria-label', 'Aktifkan mode zoom');
@@ -435,6 +456,11 @@ function initArts() {
     const rotateButton = document.getElementById('lbRotate');
     const zoomButton = document.getElementById('lbZoom');
     const imgEl = document.getElementById('lbImg');
+    let activePointerId = null;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let dragStartPanX = 0;
+    let dragStartPanY = 0;
 
     rotateButton?.addEventListener('click', () => {
       artsImageRotation += 90;
@@ -443,7 +469,11 @@ function initArts() {
 
     zoomButton?.addEventListener('click', () => {
       artsZoomMode = !artsZoomMode;
-      if (!artsZoomMode) artsImageZoom = 1;
+      if (!artsZoomMode) {
+        artsImageZoom = 1;
+        artsImagePanX = 0;
+        artsImagePanY = 0;
+      }
       imagePanel?.classList.toggle('zoom-mode', artsZoomMode);
       zoomButton.setAttribute('aria-pressed', String(artsZoomMode));
       zoomButton.setAttribute('aria-label', artsZoomMode ? 'Nonaktifkan mode zoom' : 'Aktifkan mode zoom');
@@ -454,8 +484,37 @@ function initArts() {
       if (!artsZoomMode) return;
       e.preventDefault();
       artsImageZoom = Math.min(5, Math.max(1, artsImageZoom * (e.deltaY < 0 ? 1.1 : 1 / 1.1)));
+      constrainArtsImagePan();
       updateArtsImageTransform();
     }, { passive: false });
+
+    imagePanel?.addEventListener('pointerdown', (e) => {
+      if (!artsZoomMode || artsImageZoom <= 1 || e.button !== 0 || e.target !== imgEl) return;
+      e.preventDefault();
+      activePointerId = e.pointerId;
+      dragStartX = e.clientX;
+      dragStartY = e.clientY;
+      dragStartPanX = artsImagePanX;
+      dragStartPanY = artsImagePanY;
+      imagePanel.setPointerCapture(e.pointerId);
+      imagePanel.classList.add('is-dragging');
+    });
+
+    imagePanel?.addEventListener('pointermove', (e) => {
+      if (e.pointerId !== activePointerId) return;
+      artsImagePanX = dragStartPanX + e.clientX - dragStartX;
+      artsImagePanY = dragStartPanY + e.clientY - dragStartY;
+      constrainArtsImagePan();
+      updateArtsImageTransform();
+    });
+
+    const endImagePan = (e) => {
+      if (e.pointerId !== activePointerId) return;
+      activePointerId = null;
+      imagePanel?.classList.remove('is-dragging');
+    };
+    imagePanel?.addEventListener('pointerup', endImagePan);
+    imagePanel?.addEventListener('pointercancel', endImagePan);
 
     imgEl?.addEventListener('load', updateArtsImageTransform);
     window.addEventListener('resize', updateArtsImageTransform);
