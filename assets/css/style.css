@@ -1242,6 +1242,22 @@ ul, ol {
   color: var(--text-muted);
 }
 
+.arts-lightbox-actions .lightbox-ref-btn:not(.disabled) {
+  width: 100%;
+  border-color: var(--btn-bg);
+  border-radius: var(--radius);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  font-family: var(--font-mono);
+  text-transform: none;
+}
+
+.arts-lightbox-actions .lightbox-ref-btn:not(.disabled):hover {
+  border-color: var(--btn-bg);
+  background: var(--btn-bg);
+  color: var(--btn-text);
+}
+
 .arts-lightbox-close {
   z-index: 3;
 }
