@@ -589,7 +589,7 @@ function initArts() {
         item.innerHTML = `
           <img src="${art.image}" alt="${artName}" loading="lazy" onerror="this.style.background='#d4cfc6';this.style.minHeight='200px';">
           <div class="masonry-overlay">
-            <div class="masonry-overlay-text">lihat detail</div>
+            <div class="masonry-overlay-text">${art.date}</div>
           </div>
           <div class="masonry-item-info">
             <span class="masonry-item-tag">#${type}</span>

@@ -836,6 +836,7 @@ ul, ol {
   color: #f0ece3;
   font-family: var(--font-mono);
   font-size: 12px;
+  margin-left: auto;
 }
 
 .arts-month-section {
