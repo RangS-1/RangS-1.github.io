@@ -150,3 +150,11 @@ const ARTS = [
     reference: "none"
   }
 ];
+
+const artTypes = [
+  { value: "All", label: "semua" },
+  { value: "Abstract", label: "#abstract" },
+  { value: "Character", label: "#character" },
+  { value: "OC", label: "#OC" },
+  { value: "Pixel", label: "#Pixel" }
+];

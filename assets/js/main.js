@@ -444,7 +444,21 @@ function closeLightboxArts() {
 
 function initArts() {
   const container = document.getElementById('artsContainer');
-  if (!container || typeof ARTS === 'undefined') return;
+  if (!container || typeof ARTS === 'undefined' || typeof artTypes === 'undefined') return;
+
+  const filterContainer = document.getElementById('artsFilter');
+  if (filterContainer) {
+    filterContainer.replaceChildren();
+    artTypes.forEach(({ value, label }) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'arts-filter-btn';
+      button.dataset.filter = value.toLowerCase();
+      button.textContent = label;
+      if (button.dataset.filter === 'all') button.classList.add('active');
+      filterContainer.appendChild(button);
+    });
+  }
 
   const filterBtns = document.querySelectorAll('.arts-filter-btn');
   let currentFilter = 'all';
