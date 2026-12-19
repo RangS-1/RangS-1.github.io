@@ -318,6 +318,17 @@ const ARTICLES = [
     date: "2026-12-10",
     readTime: "5 min",
     url: "/articles/search-engine-optimization/"
+  },
+  {
+  id: 30,
+    title: "Cara mengatasi bootloader GRUB hilang setelah update windows",
+    slug: "bootloader-hilang-setelah-update-windows",
+    summary: "Mengatasi permasalahan bootloader GRUB hilang setelah update windows",
+    category: "technology",
+    tags: ["bootloader", "grub", "windows"],
+    date: "2026-12-19",
+    readTime: "45 min",
+    url: "/articles/bootloader-hilang-setelah-update-windows/"
   }
 ];
 
