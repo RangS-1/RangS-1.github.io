@@ -11,12 +11,12 @@
   <meta property="og:title" content="Cara mengatasi bootloader GRUB hilang setelah update windows">
   <meta property="og:description" content="Mengatasi permasalahan bootloader GRUB hilang setelah update windows">
   <meta name="robots" content="index, follow">
-  <meta property="og:image" content="https://rangs.blog/articles/bootloader-hilang-setelah-update-windows/keyboard.png">
+  <meta property="og:image" content="https://rangs.blog/articles/bootloader-hilang-setelah-update-windows/efibootmgr.png">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Cara mengatasi bootloader GRUB hilang setelah update windows">
   <meta name="twitter:description" content="Mengatasi permasalahan bootloader GRUB hilang setelah update windows">
-  <meta name="twitter:image" content="https://rangs.blog/articles/bootloader-hilang-setelah-update-windows/keyboard.png">
+  <meta name="twitter:image" content="https://rangs.blog/articles/bootloader-hilang-setelah-update-windows/efibootmgr.png">
 
   <link rel="stylesheet" href="../../assets/css/style.css">
   <link rel="icon" href="../../about/RangS_pfp.png">
@@ -111,87 +111,80 @@
     </div>
 
     <div class="article-body">
-      <h2>Apa itu SEO?</h2>
-      <p>Search Engine Optimization (SEO) adalah proses meningkatkan visibilitas sebuah website di mesin pencari seperti Google. Pada artikel ini, kita akan bahas mengenai SEO dari dasar hingga strategi yang efektif.</p>
+      <h2>Kronologi kejadian</h2>
+      <p>Begini, pagi hari sekitar pukul 05:00 WIB, aku membuka laptop. Aku memilih os windows ketika tampilan grub muncul. Setelah menggunakan windows selama sekitar 1 jam, pada pukul 06:00 WIB, aku hendak mematikan laptop.</p>
+      <p>Namun, windows tiba-tiba update, sehingga ya... aku harus menunggu. Kita tahu kalau windows ketika update sering kali restart-restart laptopnya berulang kali, nah, ketika laptop kembali menyala, aku memilih os arch linux agar bisa shut down dengan aman, saat itu aku hendak berangkat ke sekolah.</p>
+      <p>Di sekolah, karena aku hendak melaksanakan ujian, jadi aku menggunakan arch linux untuk melaksanakan ujiannya karena ujian di sekolahku menggunakan website untuk menjawab soal. Aku tidak mau terganggu oleh windows yang update terus menerus. Setelah ujian selesai, di rumah aku kembali membuka laptop dan masuk ke os windows untuk lanjut update.</p>
+      <p>Di sini keanehan mulai muncul. Entah kenapa, layar laptopku kedap-kedip selama beberapa detik. Sebenarnya aku hendak memvideo kejadian tersebut, tetapi baru saja mengambil hp, laptop sudah kembali normal dengan masuk ke os windows.</p>
+      <p>Esoknya, ketika aku membuka laptop, bootloader GRUB tidak muncul dan langsung ke os windows. Aku terpikir kalau urutan boot di BIOS mungkin terubah, jadi aku masuk ke BIOS dengan menekan tombol F2 atau esc tergantung merek laptop. Hanya saja, tidak ada pilihan grub linux dan hanya ada tulisan Windows Boot Manager.</p>
 
-      <h2>Strategi SEO</h2>
-      <img src="image.png" alt="SEO logo" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
-      <p>SEO sebenarnya berfokus pada empat hal, yaitu:</p>
+      <h2>Kemungkinan penyebab</h2>
+      <p>Sepertinya, ada beberapa kemungkinan penyebab mengapa bootloader GRUB hilang setelah update windows. Yaitu:</p>
       <ol>
-        <li>Buat konten yang bagus</li>
-        <li>Buat konten yang bagus</li>
-        <li>Render HTML dengan cepat</li>
-        <li>Buat kode ramah untuk bot</li>
+        <li>1. Windows menghapus bootloader GRUB.</li>
+        <li>2. Windows menghapus boot entry GRUB.</li>
+        <li>3. Windows menimpa os Arch Linux sepenuhnya.</li>
       </ol>
-      <p>BTW, aku menyebut buat konten yang bagus sebanyak dua kali karena jujur saja, sangat-sangat sulit untuk mendapatkan pengunjung yang mengunjungi website, terlebih lagi jika konten tidak bagus, maka pengunjung tersebut akan keluar dari website.</p>
-      <p>Lalu apa itu HTML yang di render dengan cepat?</p>
+      <p>Pada artikel ini, kejadian yang terjadi ada pada nomor 2 yaitu windows menghapus boot entry grub.</p>
 
-      <h2>Rendering HTML</h2>
-      <p>Ada banyak cara untuk render html, contohnya yang pertama adalah CSR atau Client Site Rendering.</p>
-      <h3>Client Side Rendering</h3>
-      <p>Client Side Rendering adalah teknik merender atau menampilkan html dari sisi client atau pengguna.</p>
-      <p>Cara kerjanya adalah dengan menggunakan JavaScript untuk membuat elemen-elemen HTML yang akan ditampilkan. Hal ini bertujuan agar konten cepat untuk disajikan, hanya saja ini bisa memengaruhi kualitas html bagi bot.</p>
-      <h3>Server Side Rendering</h3>
-      <p>Server Side Rendering adalah teknik merender atau menampilkan html dari sisi server.</p>
-      <p>Cara kerjanya adalah dengan menggunakan server untuk membuat elemen-elemen HTML yang akan ditampilkan. SSR sering kali bagus karena server mengirim file html untuk ditampilkan dan juga bagus untuk bot karena mendapatkan konten penuh tanpa perlu menjalankan javascript.</p>
-      <p>Lalu, apa maksud dari kode yang ramah untuk bot? Kita masuk ke bagian selanjutnya.</p>
+      <h2>Boot Entry GRUB</h2>
+      <p>Kita bahas sedikit tentang Boot Entry GRUB. Boot Entry GRUB adalah entri atau petunjuk yang menunjukkan di mana sistem operasi hendak dimuat.</p>
+      <p>Jika kau iseng-iseng melihat isi flashdisk yang digunakan sebagai bootable drive, kau mungkin pernah menemukan file:</p>
+      <pre>grubx64.efi</pre>
+      <p>Nah, entry digunakan untuk memberitahu komputer bahwa kita akan menjalankan file tersebut agar bisa masuk ke dalam sistem operasi.</p>
+      <p>Bayangkan saja kalau entry adalah petunjuk jalan, lalu file grubx64.efi adalah arah. file tersebut mengarahkan ke sistem operasi, tetapi jika kita tidak tahu jalan, ya tersesat atau memilih jalan lain yang mana dalam kasus ini adalah Windows Boot Manager.</p>
+      <p>Sebelum memperbaiki masalahnya, kita perlu memastikan bahwa itu adalah masalahnya.</p>
 
-      <h2>Kode Ramah untuk Bot</h2>
-      <p>Kode yang ramah untuk bot berarti kode yang ditulis dengan mempertimbangkan cara kerja search engine crawlers atau bot itu sendiri. Salah satu hal yang bagus adalah dengan menambahkan meta tag pada html. Contoh:</p>
-      <pre><code>&lt;meta name="description" content="Apa itu SEO? Bagaimana cara menggunakannya? kita bahas di artikel ini."&gt;
-&lt;link rel="canonical" href="https://url"&gt;
-&lt;meta property="og:type" content="article"&gt;
-&lt;meta property="og:site_name" content="nama website"&gt;
-&lt;meta property="og:title" content="judul"&gt;
-&lt;meta property="og:description" content="deskripsi"&gt;
-&lt;meta name="robots" content="index, follow"&gt;
-&lt;meta property="og:image" content="https://url"&gt;</code></pre>
-      <p>Yang pertama adalah canonical, canonical adalah data untuk memberitahu bot bahwa kode yang kita buat memiliki url utama. Jadi untuk bilang ke bot "Hei! Website ini adalah website utamanya".</p>
-      <p>Lalu ada tag dari Open Graph, kode <code>og:</code> adalah open graph, ini digunakan untuk membuat website bagus untuk dibagikan ke media sosial, bisa dibilang sebagai data tambahan untuk menjelaskan website kita.</p>
-      <p>Dan yang paling penting dari meta tag adalah index follow. Kode:</p>
-      <pre><code>&lt;meta name="robots" content="index, follow"&gt;</code></pre>
-      <p>Mengartikan bahwa robot boleh mengunjungi website ini, jika kode ini tidak ada, bot berkemungkinan menganggap bahwa halaman website tersebut tidak boleh sembarangan di akses, apalagi jika kau menambahkan:</p>
-      <pre><code>content="noindex"</code></pre>
-      <p>Itu sudah mengartikan bahwa halaman tersebut tidak boleh diakses oleh bot. Bicara soal akses halaman, kau perlu membuat file yang bernama robots.txt dan sitemap.xml.</p>
-      <p>Oh, satu lagi, jika kau ingin tahu banyak tentang Open Graph, kau bisa akses website <a href="https://ogp.me/">ogp.me</a> untuk penjelasan lebih lanjut tentang open graph.</p>
-      <p>Baca Juga: <a href="../html-sang-fondasi-website/" target="_blank">HTML: Sang fondasi website</a></p>
+      <h2>Aturan penting</h2>
+      <p>PERINGATAN! dalam melakukan pemulihan ini, jangan memasukkan salah satu dari perintah berikut:</p>
+      <pre>grub-install
+rm -rf /boot/grub</pre>
+      <p>Jika kau memasukkan salah satu dari perintah di atas, maka kau akan kehilangan bootloader GRUB sepenuhnya atau menginstall grub baru yang menimpa grub saat ini.</p>
+      <p>Pada artikel ini juga, laptopku boot dalam mode UEFI, jadi untuk yang Legacy... well... good luck. Oh, dan juga secure boot aku matikan juga, takutnya masih belum terdeteksi jika secure bootnya aktif.</p>
+      <p>Baca Juga: <a href="../searchbootloader-hilang-setelah-update-windows" target="_blank">SEO: Berusaha diketahui oleh mesin pencari</a></p>
 
-      <h2>robots.txt dan sitemap.xml</h2>
-      <p>robots.txt adalah file penjelasan untuk bot entah itu google bot dan lain-lain. Contoh isi dari robots.txt adalah:</p>
-      <pre><code>User-agent: *
-Allow: /
-
-Sitemap: https://rangs.blog/sitemap.xml</code></pre>
-      <p>Kode di atas menjelaskan bahwa bot atau User-agent manapun boleh akses websitenya, sementara Sitemap digunakan untuk memberitahu bot bahwa file sitemapnya adalah di url tersebut.</p>
-      <p>Sitemap.xml sendiri adalah kode yang berisi semua halaman websitemu, contohnya:</p>
-      <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
-&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
-
-  &lt;url&gt;
-        &lt;loc&gt;https://rangs.blog/projects/&lt;/loc&gt;
-        &lt;lastmod&gt;2026-11-17&lt;/lastmod&gt;
-    &lt;/url&gt;
-
-&lt;/urlset&gt;</code></pre>
-      <p>Tag url memberitahu lokasi atau halaman website yang ingin ditemukan oleh pencarian google, sementara lastmod menunjukkan kapan website tersebut diperbarui. Coba sekarang cari sesuatu di google, lalu kau akan melihat hari atau tanggal di bawah judul halaman, itulah fungsi dari tag lastmod.</p>
-      <img src="rangsblog.png" alt="Hasil pencarian rangs.blog" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
-      <p>Apakah hanya itu kegunaan dari sitemap.xml? Tentu saja tidak, ia berguna untuk google search console.</p>
-
-      <h2>Google Search Console</h2>
-      <p>Google Search Console adalah alat dari google untuk membuat suatu halaman bisa dicari oleh google, kita bisa kirimkan sitemap.xml ke gsc. Karena seperti yang kita tahu, meski website yang kita buat bisa diakses, belum berarti kalau website tersebut bisa dicari dan ditemukan oleh google, memang bisa tapi lama....</p>
-      <p>Untuk cek kalau websitemu sudah bisa dicari oleh google, kau tinggal masukkan ini di input google search:</p>
-      <pre>site:namawebsite.com</pre>
-      <p>Dengan begitu, google akan menampilkan berapa banyak halaman web yang sudah dapat ditemukan.</p>
-      <p>Baca Juga: <a href="../css-sebagai-seni/" target="_blank">CSS: Seni mendesain website</a></p>
+      <h2>Memastikan dan Memulihkan Entry GRUB</h2>
+      <p>Untuk memastikan bahwa entry GRUB masih ada, kita bisa menggunakan perintah berikut di cmd atau powershell dengan mode administrator pada sistem operasi windows:</p>
+      <pre>bcdedit /enum firmware</pre>
+      <img src="bcdedit.png" alt="bcdedit /enum firmware" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Jika dilihat dari hasilnya, ini sudah fix bahwa entry bootloader grub hilang. Tapi, lakukan pengecekan kedua yaitu dengan memasukkan perintah:</p>
+      <pre>mountvol S: /S
+dir S:\EFI</pre>
+      <img src="checkefi.png" alt="check efi with dir command" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Jika tetap tidak ada grub, maka masalahnya memang dari boot entrynya.</p>
+      <p>Setelah memastikan keduanya, waktunya kita membuat flashdisk bootable dengan rufus, di sini aku menggunakan Linux Mint karena lebih mudah digunakan. Buka rufus, lalu pilih file ISO linux mint. Jika belum punya file ISO linux mint, kunjungi website <a href="https://linuxmint.com">linuxmint.com</a>.</p>
+      <img src="rufus.png" alt="membuat bootable flashdisk sistem operasi linux mint dengan rufus" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Setelah selesai, restart komputer dan masuk ke dalam bootable drive linux mint. Setelah masuk, segera buka terminal linux mint, JANGAN MENEKAN INSTALL LINUX MINT. Setelah dibuka, gunakan Ctrl + T untuk membuat terminal baru.</p>
+      <p>Masukkan perintah:</p>
+      <pre>lsblk -f</pre>
+      <img src="lsblk.png" alt="lsblk -f" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Nanti akan muncul output semua disk dan partisi. Coba perhatikan bagian /dev/nvme0n1p5 dengan penyimpanan 1 GB, serta tipe vfat. itu adalah partisi EFI arch linux kita. Tapi tergantung ya, perhatikan dan cari bagian mana yang merupakan partisi EFI. Kita bisa coba masukkan perintah berikut:</p>
+      <pre>mkdir -p /mnt/
+sudo mount /dev/nvme0n1p5 /mnt/
+ls -l /mnt/EFI/GRUB/grubx64.efi</pre>
+      <img src="mountpartition.png" alt="mount partition" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Mm... Sebenarnya metode ini useless karena kau bisa mengecek sendiri dengan file manager linux mint, tapi gak papa kalau mau belajar. Nanti ada keterangan bahwa filenya masih ada. Sekarang kita harus memasukkannya ke boot entry. Oh ya, masukkan:</p>
+      <pre>sudo blkid /dev/nvme0n1p5</pre>
+      <p>Ini digunakan untuk memperjelas detail partisi EFI nya. Setelah pengecekan, kita masukkan perintah berikut:</p>
+      <pre>sudo efibootmgr --create \
+--disk /dev/nvme0n1 \
+--part 5 \
+--label "Arch Grub" \
+--loader "\EFI\GRUB\grubx64.efi"</pre>
+      <img src="efibootmgr.png" alt="efibootmgr for create boot entry" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Setelah itu, kita masukkan perintah:</p>
+      <pre>sudo efibootmgr -o 0002</pre>
+      <p>Sedikit catatan, pada efibootmgr create, bagian --part ubah dengan nomor partisi yang sesuai, misal partisi EFI mu adalah /dev/nvme0n1p3, maka masukkan angka 3. Lalu bagian label bebas sih. Dan saat menggunakan efibootmgr -o, sesuaikan dengan nomor boot entrynya, di sini boot entrynya adalah 0002, maka cukup masukkan perintah di atas.</p>
+      <p>Step terakhir, kita perlu restart laptop atau komputer kita, nanti disuruh mencabut flashdisk jadi cabut saja. Buka halaman BIOS, pada bagian Boot, ubah urutan boot dengan menekan F5 atau F6 tergantung jenis laptopnya.</p>
+      <img src="boot.png" alt="BIOS boot menu" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Aku sebenarnya agak bingung dengan nama urutan boot di laptopku, entah kenapa menggunakan nama dengan tanda *, Jujur saja aku tak tahu cara mengubah namanya, jadi jika punyamu berbeda, maka sesuaikanlah.</p>
+      <p>Setelah itu, save changes dan exit. BOOM! boot menu kembali muncul, kau bisa testing dengan masuk ke os arch dan windows secara bergiliran.</p>
+      <p>Baca Juga: <a href="../absolute-arch-linux-experience/" target="_blank">Arch Linux: OS yang tidak sesulit itu</a></p>
+      <img src="bootmenu.png" alt="GRUB boot menu" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
 
       <h2>Kesimpulan</h2>
-      <p>Website yang baik adalah website yang bagus baik bagi pengguna maupun oleh Bot, serta buat konten yang bagus karena jika tidak, pengguna yang memasuki halaman websitemu akan tidak tertarik dan pergi begitu saja, lagipula semenjak ada AI, sangat jarang orang yang benar-benar mengakses sebuah website ketika mencari informasi umum. Kau bisa klik video berikut untuk pelajari lebih lanjut:
-        <a href="https://youtu.be/-B58GgsehKQ?si=yDBPRczhytUaAruO" target="_blank">
-          Link ke Video.
-          <img src="thumbnail.png" alt="Thumbnail Youtube from Fireship about SEO for developers" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
-        </a>
-      </p>
-      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+      <p>Bootloader yang hilang setelah update Windows dapat dipulihkan dengan membuat entry boot baru. Aku agak bingung, kenapa Windows malah menghapus entry bootloadernya? Apakah hanya karena aku menggunakan Arch Linux ketika Windows sedang update? Tidak mungkin kan?. Benar kata orang-orang, update windows malah mengganggu, kalau di Linux bisa di update sesuai keinginan, kapan saja. Terima kasih kepada Windows karena melakukan hal ini, setidaknya aku belajar hal baru. Omong-omong ini kejadian yang kedua kalinya loh! Dulu yang pertama juga karena update windows, jadi siap-siap kalau terjadi lagi.</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>
     </div>
 
     <div class="article-nav-row">
@@ -232,7 +225,7 @@ Sitemap: https://rangs.blog/sitemap.xml</code></pre>
   <script>
     document.addEventListener('DOMContentLoaded', () => {
       if (typeof ARTICLES === 'undefined') return;
-      const related = ARTICLES.filter(a => a.slug !== 'search-engine-optimization')
+      const related = ARTICLES.filter(a => a.slug !== 'bootloader-hilang-setelah-update-windows')
         .sort(() => Math.random() - 0.5).slice(0, 4);
       const container = document.getElementById('relatedList');
       related.forEach(article => {
