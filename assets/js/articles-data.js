@@ -329,6 +329,17 @@ const ARTICLES = [
     date: "2026-12-19",
     readTime: "45 min",
     url: "/articles/bootloader-hilang-setelah-update-windows/"
+  },
+  {
+    id: 31,
+      title: "Mengatasi permission denied pada linux",
+      slug: "mengatasi-error-permission-denied",
+      summary: "Cara mengatasi permasalahan permission denied pada linux",
+      category: "technology",
+      tags: ["permission", "linux", "error"],
+      date: "2026-12-20",
+      readTime: "23 min",
+      url: "/articles/mengatasi-error-permission-denied/"
   }
 ];
 

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mengatasi permission denied pada linux — ./RangS Blog</title>
+  <meta name="description" content="Cara mengatasi permasalahan permission denied pada linux">
+  <link rel="canonical" href="https://rangs.blog/articles/mengatasi-error-permission-denied/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="Mengatasi permission denied pada linux">
+  <meta property="og:description" content="Cara mengatasi permasalahan permission denied pada linux">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/mengatasi-error-permission-denied/ls.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mengatasi permission denied pada linux">
+  <meta name="twitter:description" content="Cara mengatasi permasalahan permission denied pada linux">
+  <meta name="twitter:image" content="https://rangs.blog/articles/mengatasi-error-permission-denied/ls.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"Mengatasi error permission denied",
+    "description":"Penjelasan lengkap tentang Mengatasi error permission denied pada linux",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-12-20",
+    "dateModified":"2026-12-20",
+    "keywords":[
+      "touch typing",
+      "productivity",
+      "skills"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-12-20</span>
+        <span>·</span>
+        <span>23 min read</span>
+      </div>
+      <h1 class="article-headline">Mengatasi error permission denied</h1>
+      <p class="article-summary">Cara mengatasi permasalahan permission denied pada linux</p>
+      <div class="article-tags-row">
+        <span class="tag">#permission</span>
+        <span class="tag">#linux</span>
+        <span class="tag">#error</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Kronologi</h2>
+      <p>Setiap kali aku mencoba menjalankan perintah <code>npm run dev</code>, selalu muncul error seperti:</p>
+      <pre><code>sh: line 1: node_modules/.bin/vite: Permission denied</code></pre>
+      <p>Padahal aku sudah mencoba mengatasinya dengan menjalankan perintah <code>chmod +x node_modules/.bin/vite</code>. Tetapi tetap saja, ku cari akar masalahnya dan akhirnya aku menemukannya.</p>
+
+      <h2>Permission</h2>
+      <p>Seperti yang kita tahu, permission adalah hak akses yang dimiliki oleh pengguna untuk mengakses file atau direktori tertentu pada sebuah sistem.</p>
+      <p>Jika kalian pengguna MacOS, mungkin sering kali ada pop up meminta password jika mengedit file atau mengakses folder tertentu, itu adalah contoh sederhana dari permission. Kalau pengguna windows, mungkin kalian tidak akan dimintai password, tetapi sering kali ada pop up yes atau no ketika menginstall suatu aplikasi, itu juga salah satu dari permission.</p>
+      <p>Permission terbagi menjadi 3 yaitu:</p>
+      <ol>
+        <li>Read (r)</li>
+        <li>Write (w)</li>
+        <li>Execute (x)</li>
+      </ol>
+      <p>Read adalah hak akses untuk membaca file atau direktori, Write adalah hak akses untuk menulis file atau direktori, dan Execute adalah hak akses untuk menjalankan file atau direktori. Jika kalian pengguna Linux, coba jalankan perintah:</p>
+      <pre><code>ls -l</code></pre>
+      <img src="ls.png" alt="perintah untuk menampilkan informasi file dan permissionnya" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <p>Bisa dilihat, di sebelah kiri output terdapat pola seperti:</p>
+      <pre><code>-rwxr-xr-x</code></pre>
+      <p>Itu menjelaskan bahwa file tersebut memiliki permission read, write, dan execute.</p>
+      <p>Baca Juga: <a href="../html-sang-fondasi-website/" target="_blank">HTML: Sang fondasi website</a></p>
+
+      <h2>Cara mengatasi masalah</h2>
+      <p>Seperti yang kukatakan di awal, aku sudah mencoba memasukkan perintah:</p>
+      <pre><code>sudo chmod +x nama_file</code></pre>
+      <p>Namun error masih terjadi. Padahal jika memasukkan perintah tersebut, maka file yang harusnya memiliki permission 755 (-rwxr-xr-x) malah tetap 644 (rw-r--r--). Kita harus tahu dulu dari mana permission 644 tersebut berasal.</p>
+      <p>File yang kujalankan ini berada pada direktori:</p>
+      <pre>/mnt/rangs/</pre>
+      <p>Yang mana, direktori tersebut berasal dari konfigurasi fstab. Fstab adalah file konfigurasi yang digunakan oleh sistem operasi Linux untuk mendefinisikan bagaimana filesystem atau partisi harus dimount, berikut adalah contohnya:</p>
+      <pre>UUID=nomor-acak-uuid   /mnt/rangs   ntfs-3g   defaults,nofail,uid=1000,gid=1000,dmask=022,fmask=133   0   0</pre>
+      <p>Coba kau perhatikan bagian <code>fmask=133</code>, bagian tersebut menentukan permission default untuk file dan direktori di dalam filesystem tersebut.</p>
+      <p>Secara default, permission bernilai 777, tetapi karena fmasknya bernilai 133, maka permission file yang dibuat akan menjadi 644 (rw-r--r--). Jadi untuk atasi hal ini, cukup dengan mengubahnya menjadi:</p>
+      <pre>UUID=nomor-acak-uuid   /mnt/rangs   ntfs-3g   defaults,nofail,uid=1000,gid=1000,dmask=022,fmask=022   0   0</pre>
+      <p>Kenapa harus 022? karena permission bernilai 777 dikurangi dengan fmask=022, bernilai 755 (rwxr-xr-x).</p>
+      <pre>777 - 022 = 755</pre>
+      <p>Setelah selesai mengubah konfigurasi fstab, cukup restart saja laptop atau komputermu, nanti file-file di dalam direktori tersebut akan memiliki permission 755 secara default, tetapi kau tetap bisa mengubahnya dengan perintah:</p>
+      <pre><code>sudo chmod +x nama_file</code></pre>
+      <p>Baca Juga: <a href="../bootloader-hilang-setelah-update-windows/" target="_blank">Cara mengatasi bootloader GRUB hilang setelah update windows</a></p>
+
+      <h2>Kesimpulan</h2>
+      <p>Terkadang permasalahan yang kita alami berasal dari akarnya. Konfigurasi fstab adalah salah satu akar dari masalah permission, jika konfigurasi tidak sesuai, maka file-file di dalamnya mungkin tidak bisa diakses dengan benar, dalam hal ini mengubahnya menjadi permission 755.</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'mengatasi-error-permission-denied')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>
