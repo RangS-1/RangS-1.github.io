@@ -181,6 +181,12 @@
         <loc>https://rangs.blog/articles/bootloader-hilang-setelah-update-windows/</loc>
         <lastmod>2026-12-19</lastmod>
     </url>
+
+    <url>
+        <loc>https://rangs.blog/articles/mengatasi-error-permission-denied/</loc>
+        <lastmod>2026-12-20</lastmod>
+    </url>
+
     <!-- Projects -->
     <url>
         <loc>https://rangs.blog/projects/</loc>
