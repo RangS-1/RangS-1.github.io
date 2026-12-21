@@ -340,6 +340,17 @@ const ARTICLES = [
       date: "2026-12-20",
       readTime: "23 min",
       url: "/articles/mengatasi-error-permission-denied/"
+  },
+  {
+    id: 32,
+      title: "Lebih baik menggunakan controller atau keyboard untuk game platforming?",
+      slug: "controller-dan-keyboard-game-platforming",
+      summary: "Manakah yang lebih baik diantara controller dan keyboard untuk bermain game platforming? Kita bahas di artikel ini.",
+      category: "game",
+      tags: ["celeste", "platforming", "controller"],
+      date: "2026-12-21",
+      readTime: "5 min",
+      url: "/articles/controller-dan-keyboard-game-platforming/"
   }
 ];
 
