@@ -351,6 +351,17 @@ const ARTICLES = [
       date: "2026-12-21",
       readTime: "5 min",
       url: "/articles/controller-dan-keyboard-game-platforming/"
+  },
+  {
+    id: 33,
+      title: "Google Search Console: Alat gratis untuk mengoptimalkan website",
+      slug: "google-search-console",
+      summary: "Google Search Console adalah alat gratis yang membantu Anda mengoptimalkan website Anda agar lebih baik dalam pencarian. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+      category: "technology",
+      tags: ["google", "search console", "seo"],
+      date: "2026-12-22",
+      readTime: "5 min",
+      url: "/articles/google-search-console/"
   }
 ];
 
