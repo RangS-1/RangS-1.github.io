@@ -24,6 +24,14 @@
   --font-mono: 'Space Mono', monospace;
   --font-heading: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-pill: 20px;
+  --radius-circle: 50%;
+  --overlay-dark: rgba(28,28,26,0.7);
+  --overlay-dark-heavy: rgba(28,28,26,0.85);
+  --overlay-shadow: rgba(0, 0, 0, 0.05);
+  --overlay-mobile: rgba(0, 0, 0, 0.03);
 }
 
 
@@ -104,7 +112,7 @@ ul, ol {
   font-size: 13px;
   color: var(--text-muted);
   padding: 5px 14px;
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   text-decoration: none;
   transition: all 0.15s ease;
   letter-spacing: -0.01em;
@@ -327,7 +335,7 @@ ul, ol {
   font-family: var(--font-mono);
   font-size: 13px;
   padding: 10px 20px;
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   cursor: pointer;
   transition: all 0.15s ease;
   text-decoration: none;
@@ -340,7 +348,7 @@ ul, ol {
   font-family: var(--font-mono);
   font-size: 23px;
   padding: 10px 20px;
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   cursor: pointer;
   transition: all 0.15s ease;
   text-decoration: none;
@@ -513,7 +521,7 @@ ul, ol {
   color: var(--tag-text);
   border: 1px solid var(--border);
   padding: 4px 10px;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
 }
 
 
@@ -646,7 +654,7 @@ ul, ol {
   color: var(--tag-text);
   border: 1px solid var(--border);
   padding: 3px 8px;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
   text-decoration: none;
   transition: all 0.15s;
 }
@@ -803,7 +811,7 @@ ul, ol {
   color: var(--tag-text);
   border: 1px solid var(--border);
   padding: 2px 7px;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
   display: inline-block;
   margin-bottom: 4px;
 }
@@ -819,7 +827,7 @@ ul, ol {
 .masonry-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(28,28,26,0.7);
+  background: var(--overlay-dark);
   display: flex;
   align-items: flex-end;
   padding: 16px;
@@ -833,7 +841,7 @@ ul, ol {
 }
 
 .masonry-overlay-text {
-  color: #f0ece3;
+  color: var(--bg);
   font-family: var(--font-mono);
   font-size: 12px;
   margin-left: auto;
@@ -863,7 +871,7 @@ ul, ol {
   font-family: var(--font-mono);
   font-size: 12px;
   padding: 5px 12px;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-muted);
@@ -950,7 +958,7 @@ ul, ol {
 .lightbox-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(28,28,26,0.85);
+  background: var(--overlay-dark-heavy);
   z-index: 999;
   display: flex;
   align-items: center;
@@ -1066,7 +1074,7 @@ ul, ol {
   border: 1px solid var(--border);
   width: 32px;
   height: 32px;
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   cursor: pointer;
   font-size: 16px;
   display: flex;
@@ -1154,7 +1162,7 @@ ul, ol {
   align-items: center;
   justify-content: center;
   border: 1px solid var(--border);
-  border-radius: 50%;
+  border-radius: var(--radius-circle);
   background: var(--bg-card);
   color: var(--text);
   cursor: pointer;
@@ -1414,8 +1422,8 @@ ul, ol {
 }
 
 .article-body pre {
-  background: #1c1c1a;
-  color: #d4cfc6;
+  background: var(--text);
+  color: var(--border);
   padding: 20px;
   border-radius: var(--radius-lg);
   overflow-x: auto;
@@ -1431,7 +1439,7 @@ ul, ol {
   background: var(--bg-alt);
   border: 1px solid var(--border);
   padding: 2px 6px;
-  border-radius: 3px;
+  border-radius: var(--radius-xs);
   color: var(--accent-link);
 }
 
@@ -1439,7 +1447,7 @@ ul, ol {
   background: none;
   border: none;
   padding: 0;
-  color: #d4cfc6;
+  color: var(--border);
 }
 
 .article-body ul, .article-body ol {
@@ -1483,7 +1491,7 @@ ul, ol {
   min-width: 36px;
   height: 36px;
   padding: 0 8px;
-  border-radius: 6px;
+  border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--bg-card);
   color: var(--text-muted);
@@ -1598,7 +1606,7 @@ ul, ol {
     border-bottom: none;
     padding: 0;
     padding-bottom: env(safe-area-inset-bottom, 0px);
-    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 -2px 10px var(--overlay-shadow);
   }
 
   .sub-nav-inner {
@@ -1645,7 +1653,7 @@ ul, ol {
   .sub-nav a.active {
     color: var(--text);
     border-top-color: var(--text);
-    background: rgba(0, 0, 0, 0.03);
+    background: var(--overlay-mobile);
   }
 
   body:has(.sub-nav) {
