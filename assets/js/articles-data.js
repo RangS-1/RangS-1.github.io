@@ -362,6 +362,17 @@ const ARTICLES = [
       date: "2026-12-22",
       readTime: "5 min",
       url: "/articles/google-search-console/"
+  },
+  {
+    id: 34,
+      title: "Google PageSpeed Insights: Alat gratis untuk mengukur kecepatan website",
+      slug: "google-pagespeed-insights",
+      summary: "Google PageSpeed Insights adalah alat gratis yang membantu Anda mengukur kecepatan website Anda. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+      category: "technology",
+      tags: ["google", "pagespeed", "performance"],
+      date: "2026-12-23",
+      readTime: "5 min",
+      url: "/articles/google-pagespeed-insights/"
   }
 ];
 
