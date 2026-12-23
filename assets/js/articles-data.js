@@ -29,7 +29,7 @@ const ARTICLES = [
     summary: "Bagaimana cara seorang programmer yang baik itu berfikir?",
     category: "technology",
     tags: ["review", "linux", "distro", "arch"],
-    date: "2026-06-7",
+    date: "2026-06-07",
     readTime: "20 min",
     url: "/articles/programming-yang-sebenarnya/"
   },
