@@ -371,7 +371,7 @@ const ARTICLES = [
       category: "technology",
       tags: ["google", "pagespeed", "performance"],
       date: "2026-12-23",
-      readTime: "5 min",
+      readTime: "8 min",
       url: "/articles/google-pagespeed-insights/"
   }
 ];
