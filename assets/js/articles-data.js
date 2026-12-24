@@ -384,6 +384,17 @@ const ARTICLES = [
       date: "2026-12-24",
       readTime: "4 min",
       url: "/articles/memahami-perangkat-lunak/"
+  },
+  {
+    id: 36,
+      title: "Apa itu Compiler?",
+      slug: "apa-itu-compiler",
+      summary: "Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya",
+      category: "technology",
+      tags: ["compiler", "interpreter", "software"],
+      date: "2026-12-24",
+      readTime: "6 min",
+      url: "/articles/apa-itu-compiler/"
   }
 ];
 

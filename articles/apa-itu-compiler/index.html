@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apa itu Compiler? — ./RangS Blog</title>
+  <meta name="description" content="Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.">
+  <link rel="canonical" href="https://rangs.blog/articles/apa-itu-compiler/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="Apa itu Compiler?">
+  <meta property="og:description" content="Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/apa-itu-compiler/clang.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apa itu Compiler?">
+  <meta name="twitter:description" content="Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/apa-itu-compiler/clang.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+  <style>
+    .article-nav-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .article-nav-link {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      text-decoration: none;
+    }
+    .article-nav-link:hover { color: var(--text); opacity: 1; }
+    .article-nav-link.prev::before { content: '← '; }
+    .article-nav-link.next::after { content: ' →'; }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"Apa itu Compiler?",
+    "description":"Penjelasan lengkap tentang Compiler, serta penjelasan mengenai teknologi dibaliknya.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-12-24",
+    "dateModified":"2026-12-24",
+    "keywords":[
+      "Compiler",
+      "Interpreter",
+      "Software"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-12-24</span>
+        <span>·</span>
+        <span>6 min read</span>
+      </div>
+      <h1 class="article-headline">Apa itu Compiler?</h1>
+      <p class="article-summary">Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.</p>
+      <div class="article-tags-row">
+        <span class="tag">#compiler</span>
+        <span class="tag">#interpreter</span>
+        <span class="tag">#software</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Apa itu Compiler?</h2>
+      <p>Compiler adalah alat yang digunakan oleh programmer untuk mengubah bahasa pemrograman menjadi kode mesin yang dapat dijalankan oleh mesin.</p>
+      <p>Pada artikel ini, kita akan membahas cara kerja dari compiler.</p>
+
+      <h2>Binary</h2>
+      <img src="binary.png" alt="Gambar binary" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Komputer hanya mengerti 0 dan 1 alias biner, 0 artinya off/mati dan 1 artinya on/nyala. Programmer memang bisa menulis deret 0 dan 1, tapi akan membutuhkan waktu yang sangat lama untuk program sederhana sekalipun. Karena itulah, terdapat ide untuk membuat kode mudah dibaca oleh manusia yaitu bahasa pemrograman.</p>
+      <p>Meski begitu, komputer yang hanya mengerti 0 dan 1 perlu penerjemah untuk menjembatani bahasa manusia dengan bahasa mesin yang disebut sebagai compiler.</p>
+      
+      <h2>Cara kerja Compiler</h2>
+      <p>Terdapat beberapa langkah yang dilakukan oleh Compiler. Kita akan bahas satu persatu.</p>
+      <h3>Lexing</h3>
+      <p>Kode dipecah menjadi beberapa potongan kecil yang disebut sebagai token. Contoh kode yang dipecah adalah syntax, nama suatu variabel, operator, simbol, dan lain-lain.</p>
+      <h3>Parsing</h3>
+      <img src="parse-tree.png" alt="Parse Tree" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Token yang dihasilkan dari Lexing disusun menjadi struktur menyerupai pohon, ini biasa disebut sebagai Parse Tree atau Abstract Syntax Tree (AST).</p>
+      <h3>Semantic</h3>
+      <p>Kode dicek makna dan konsistensi logikanya. Jika program memiliki logika yang tidak valid alias ngawur, maka compiler berhenti dengan pesan SyntaxError.</p>
+      <h3>Intermediate Representation / IR</h3>
+      <p>Intermediate Representation atau IR adalah jembatan antara bagian depan yang mengatur cara penulisan kode dengan bagian belakang yang mengatur output berupa kode untuk CPU/GPU tertentu. Contoh kegunaan IR adalah menghapus kode mati seperti komentar, analisis keamanan seperti yang dilakuka Rust dengan Borrowcheckernya, dan lain-lain.</p>
+      <p>Tak hanya itu, IR juga memungkinkann compiler untuk melakukan optimasi secara efektif sebelum ia menghasilkan kode khusus untuk mesin.</p>
+      <h3>Optimasi CPU</h3>
+      <p>Setelah selesai dengan urusan IR, compiler melakukan optimasi tingkat rendah pada kode untuk meningkatkan kinerjanya, contoh menghapus kode yang berlebihan, pola akses memori ditingkatkan, instruksi diatur ulang secara aman.</p>
+      <h3>Output</h3>
+      <p>Pada akhirnya, compiler menghasilkan program utuh yang diatur sedemikian rupa untuk bekerja pada satu arsitektur, misalnya arsitektur x86, ARM, RISC-V. Dan juga compiler mengatur alokasi register, register itu semacam unit sangat kecil dalam sebuah memori yang digunakan untuk menyimpan data, alamat, dan instruksi.</p>
+      <p>Baca Juga: <a href="../bahasa-pemrograman-javascript/" target="_blank">Javascript: Bahasa pemrograman dengan ekosistem terluas</a></p>
+
+      <h2>Contoh Compiler</h2>
+      <img src="clang.png" alt="Logo compiler C++ yaitu Clang" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <p>Setiap bahasa pemrograman memiliki compilernya masing-masing, tapi kita ambil contoh saja dari bahasa pemrograman C++ yang menggunakan GNU Compiler Collection (g++), Clang yang berbasis LLVM, MSVC (Microsoft Visual C++).</p>
+      <p>Kau mungkin bertanya kenapa ada banyak Compiler untuk satu bahasa pemrograman? Itu karena arsitektur tiap komputer berbeda-beda. Arsitektur yang kumaksud adalah x86 dan semacamnya. Terlebih lagi setiap sistem operasi memiliki aturan binernya sendiri. Karena itu, biasanya g++ atau gcc identik dengan GNU/Linux, Clang identik dengan ekosistem Apple, dan MSVC yang fokus pada Windows. Setiap compiler memiliki kelebihan dan kekurangannya sendiri.</p>
+
+      <h2>Kelebihan Compiler</h2>
+      <p>Compiler memiliki berbagai kelebihan yaitu:</p>
+      <ul>
+        <li>Performa eksekusi yang cepat atau bahkan sangat cepat</li>
+        <li>Tidak meminta pengguna akhir untuk menginstall compiler karena memang sudah berupa file executable dari awal</li>
+        <li>Error diketahui dari awal</li>
+      </ul>
+      <p>Meski begitu, compiler juga memiliki kekurangan yaitu:</p>
+      <ul>
+        <li>Tidak fleksibel karena umumnya file hasil compile terikat dengan pada sistem atau arsitektur masing-masing</li>
+        <li>Waktu kompilasi yang mungkin saja lambat, terutama saat build</li>
+      </ul>
+      <p>Ada alternatif lain untuk menjalankan membuat sebuah program komputer selain compiler, yaitu Interpreter</p>
+      <p>Baca Juga: <a href="../memahami-perangkat-lunak/" target="_blank">Memahami lebih dalam tentang perangkat lunak</a></p>
+
+      <h2>Interpreter</h2>
+      <p>Interpreter mengeksekusi program secara langsung dan baris per baris dari awal sampai akhir. Ia tidak menghasilkan file executable secara langsung, tetapi menjalankannya lebih dulu.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Compiler adalah alat yang digunakan untuk mengubah kode yang dipahami oleh manusia menjadi instruksi mesin, serta membuat file executable sehingga memiliki performa yang cepat.</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof ARTICLES === 'undefined') return;
+      const related = ARTICLES.filter(a => a.slug !== 'apa-itu-compiler')
+        .sort(() => Math.random() - 0.5).slice(0, 4);
+      const container = document.getElementById('relatedList');
+      related.forEach(article => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.style.cursor = 'pointer';
+        card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+        card.addEventListener('click', () => { window.location.href = article.url; });
+        container.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>

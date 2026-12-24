@@ -206,6 +206,11 @@
         <loc>https://rangs.blog/articles/memahami-perangkat-lunak/</loc>
         <lastmod>2026-12-24</lastmod>
     </url>
+
+    <url>
+        <loc>https://rangs.blog/articles/apa-itu-compiler/</loc>
+        <lastmod>2026-12-24</lastmod>
+    </url>
     
     <!-- Projects -->
     <url>
