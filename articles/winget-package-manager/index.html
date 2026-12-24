@@ -104,7 +104,7 @@
       </p>
 
       <h2>Winget</h2>
-      <img src="winget.png" alt="Logo Winget" style="width:100%;height:-50%;border-radius:8px;margin:24px 0;">
+      <img src="winget.png" alt="Logo Winget" class="img-full">
       <p>
         Jadi apa itu Winget? Winget adalah package manager resmi untuk Windows 10 dan Windows 11.
         Winget memungkinkan pengguna untuk menginstal, memperbarui, dan menghapus package secara mudah melalui terminal.
@@ -139,7 +139,7 @@ winget --version                            Menampilkan versi Winget</code></pre
         Setelah itu, kita bisa membuat package dengan perintah berikut:
       </p>
       <pre><code>wingetcreate new &lt;url-installer-packagemu&gt;</code></pre>
-      <img src="screenshotwingetcreate.png" alt="Screenshot proses membuat package dengan wingetcreate" style="width:100%;border-radius:8px;margin:24px 0;">
+      <img src="screenshotwingetcreate.png" alt="Screenshot proses membuat package dengan wingetcreate" class="img-full">
       <p>
         Nanti tinggal ikuti saja perintah yang diberikan oleh wingetcreate. Akan ada beberapa pertanyaan yang perlu dijawab,
         seperti nama package, versi, deskripsi, dan lain-lain. Setelah selesai, wingetcreate akan membuat file manifest yang berisi informasi package yang kita buat.
@@ -151,7 +151,7 @@ winget --version                            Menampilkan versi Winget</code></pre
       <p>
         Tetapi, jika validasi manifest berhasil, biasanya akan ada pertanyaan untuk mengirimkan package ke Winget.
       </p>
-      <img src="wingetvalidation.png" alt="Screenshot Validasi Winget yang gagal" style="width:100%;border-radius:8px;margin:24px 0;">
+      <img src="wingetvalidation.png" alt="Screenshot Validasi Winget yang gagal" class="img-full">
       <p>
         Jika muncul pertanyaan untuk membuat pull request, kau bisa mengetik "y" dan enter, maka ia akan membuat pull request ke Winget dengan cara
         fork repository winget-pkgs ke akun githubmu. Nanti kau akan diminta untuk login ke github dan diberi link pull request jika validasi berhasil.
@@ -159,7 +159,7 @@ winget --version                            Menampilkan versi Winget</code></pre
       </p>
 
       <h2>Review dari Microsoft Team.</h2>
-      <img src="githubreview.png" alt="Tampilan halaman pull request untuk menunggu review dari maintainer winget" style="width:100%;height:-50%;border-radius:8px;margin:24px 0;">
+      <img src="githubreview.png" alt="Tampilan halaman pull request untuk menunggu review dari maintainer winget" class="img-full">
       <p>
         Bisa kau lihat dari gambar di atas, gambar di atas adalah tampilan halaman pull request yang kita buat dengan wingetcreate.
         Pada pull request tersebut juga terdapat beberapa checklist yang harus dilalui sebelum package kita diterima oleh Winget. seperti:
@@ -174,7 +174,7 @@ winget install --manifest &lt;path-to-manifest-file&gt;</code></pre>
         Dari pengalamanku, biasanya review dari wingetvalidator-prod akan cepat, tetapi review dari maintainer asli winget bisa memakan waktu hingga beberapa minggu, kalau tidak salah sekitar 2 minggu.
         Setelah 2 minggu menunggu review dari maintainer asli winget, aku mendapatkan response melalui komentar pull request bahwa ada perbaikan yang perlu dilakukan.
       </p>
-      <img src="reviewdemitrius.png" alt="Screenshot moderator approved dari Demitrius Nelon" style="width:100%;height:-50%;border-radius:8px;margin:24px 0;">
+      <img src="reviewdemitrius.png" alt="Screenshot moderator approved dari Demitrius Nelon" class="img-full">
       <p>
         Maintainer asli winget bernama <a href="https://github.com/stephengillie">Stephen Gillie</a>, dia yang memberikan komentar perbaikan yang harus kulakukan pada package yang kubuat.
         Sementara itu, <a href="https://github.com/denelon">Demitrius Nelon</a> mengecek kembali package yang kubuat, setelah sesuai dan tidak ada error, ia memberikan moderator-approved dan wingetbot otomatis merge pull requestku ke repository winget-pkgs.
@@ -205,7 +205,7 @@ winget install --manifest &lt;path-to-manifest-file&gt;</code></pre>
         Jika kau tertarik lebih lanjut dengan ekosistem open source di Windows, aku sarankan untuk menonton video berikut:
         <a href="https://youtu.be/RchzolDcKA4?si=9twjEpbGi2LfnVTJ" target="_blank">
           Link ke Video.
-          <img src="thumbnail.png" alt="Thumbnail Youtube from Freecodecamp.org" loading="lazy" style="width:100%;border-radius:8px;margin:24px 0;">
+          <img src="thumbnail.png" alt="Thumbnail Youtube from Freecodecamp.org" loading="lazy" class="img-full">
         </a>
       </p>
       <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>

@@ -95,7 +95,7 @@
       <p>Pada artikel ini, kita akan membahas cara kerja dari compiler.</p>
 
       <h2>Binary</h2>
-      <img src="binary.png" alt="Gambar binary" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="binary.png" alt="Gambar binary" class="img-full">
       <p>Komputer hanya mengerti 0 dan 1 alias biner, 0 artinya off/mati dan 1 artinya on/nyala. Programmer memang bisa menulis deret 0 dan 1, tapi akan membutuhkan waktu yang sangat lama untuk program sederhana sekalipun. Karena itulah, terdapat ide untuk membuat kode mudah dibaca oleh manusia yaitu bahasa pemrograman.</p>
       <p>Meski begitu, komputer yang hanya mengerti 0 dan 1 perlu penerjemah untuk menjembatani bahasa manusia dengan bahasa mesin yang disebut sebagai compiler.</p>
       
@@ -104,7 +104,7 @@
       <h3>Lexing</h3>
       <p>Kode dipecah menjadi beberapa potongan kecil yang disebut sebagai token. Contoh kode yang dipecah adalah syntax, nama suatu variabel, operator, simbol, dan lain-lain.</p>
       <h3>Parsing</h3>
-      <img src="parse-tree.png" alt="Parse Tree" style="display:block;width:50%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="parse-tree.png" alt="Parse Tree" class="img-half">
       <p>Token yang dihasilkan dari Lexing disusun menjadi struktur menyerupai pohon, ini biasa disebut sebagai Parse Tree atau Abstract Syntax Tree (AST).</p>
       <h3>Semantic</h3>
       <p>Kode dicek makna dan konsistensi logikanya. Jika program memiliki logika yang tidak valid alias ngawur, maka compiler berhenti dengan pesan SyntaxError.</p>
@@ -118,7 +118,7 @@
       <p>Baca Juga: <a href="../bahasa-pemrograman-javascript/" target="_blank">Javascript: Bahasa pemrograman dengan ekosistem terluas</a></p>
 
       <h2>Contoh Compiler</h2>
-      <img src="clang.png" alt="Logo compiler C++ yaitu Clang" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="clang.png" alt="Logo compiler C++ yaitu Clang" class="img-full">
       <p>Setiap bahasa pemrograman memiliki compilernya masing-masing, tapi kita ambil contoh saja dari bahasa pemrograman C++ yang menggunakan GNU Compiler Collection (g++), Clang yang berbasis LLVM, MSVC (Microsoft Visual C++).</p>
       <p>Kau mungkin bertanya kenapa ada banyak Compiler untuk satu bahasa pemrograman? Itu karena arsitektur tiap komputer berbeda-beda. Arsitektur yang kumaksud adalah x86 dan semacamnya. Terlebih lagi setiap sistem operasi memiliki aturan binernya sendiri. Karena itu, biasanya g++ atau gcc identik dengan GNU/Linux, Clang identik dengan ekosistem Apple, dan MSVC yang fokus pada Windows. Setiap compiler memiliki kelebihan dan kekurangannya sendiri.</p>
 

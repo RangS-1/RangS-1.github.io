@@ -125,23 +125,23 @@ rm -rf /boot/grub</pre>
       <h2>Memastikan dan Memulihkan Entry GRUB</h2>
       <p>Untuk memastikan bahwa entry GRUB masih ada, kita bisa menggunakan perintah berikut di cmd atau powershell dengan mode administrator pada sistem operasi windows:</p>
       <pre>bcdedit /enum firmware</pre>
-      <img src="bcdedit.png" alt="bcdedit /enum firmware" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="bcdedit.png" alt="bcdedit /enum firmware" class="img-full">
       <p>Jika dilihat dari hasilnya, ini sudah fix bahwa entry bootloader grub hilang. Tapi, lakukan pengecekan kedua yaitu dengan memasukkan perintah:</p>
       <pre>mountvol S: /S
 dir S:\EFI</pre>
-      <img src="checkefi.png" alt="check efi with dir command" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="checkefi.png" alt="check efi with dir command" class="img-full">
       <p>Jika tetap tidak ada grub, maka masalahnya memang dari boot entrynya.</p>
       <p>Setelah memastikan keduanya, waktunya kita membuat flashdisk bootable dengan rufus, di sini aku menggunakan Linux Mint karena lebih mudah digunakan. Buka rufus, lalu pilih file ISO linux mint. Jika belum punya file ISO linux mint, kunjungi website <a href="https://linuxmint.com">linuxmint.com</a>.</p>
-      <img src="rufus.png" alt="membuat bootable flashdisk sistem operasi linux mint dengan rufus" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="rufus.png" alt="membuat bootable flashdisk sistem operasi linux mint dengan rufus" class="img-full">
       <p>Setelah selesai, restart komputer dan masuk ke dalam bootable drive linux mint. Setelah masuk, segera buka terminal linux mint, JANGAN MENEKAN INSTALL LINUX MINT. Setelah dibuka, gunakan Ctrl + T untuk membuat terminal baru.</p>
       <p>Masukkan perintah:</p>
       <pre>lsblk -f</pre>
-      <img src="lsblk.png" alt="lsblk -f" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="lsblk.png" alt="lsblk -f" class="img-full">
       <p>Nanti akan muncul output semua disk dan partisi. Coba perhatikan bagian /dev/nvme0n1p5 dengan penyimpanan 1 GB, serta tipe vfat. itu adalah partisi EFI arch linux kita. Tapi tergantung ya, perhatikan dan cari bagian mana yang merupakan partisi EFI. Kita bisa coba masukkan perintah berikut:</p>
       <pre>mkdir -p /mnt/
 sudo mount /dev/nvme0n1p5 /mnt/
 ls -l /mnt/EFI/GRUB/grubx64.efi</pre>
-      <img src="mountpartition.png" alt="mount partition" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="mountpartition.png" alt="mount partition" class="img-full">
       <p>Mm... Sebenarnya metode ini useless karena kau bisa mengecek sendiri dengan file manager linux mint, tapi gak papa kalau mau belajar. Nanti ada keterangan bahwa filenya masih ada. Sekarang kita harus memasukkannya ke boot entry. Oh ya, masukkan:</p>
       <pre>sudo blkid /dev/nvme0n1p5</pre>
       <p>Ini digunakan untuk memperjelas detail partisi EFI nya. Setelah pengecekan, kita masukkan perintah berikut:</p>
@@ -150,16 +150,16 @@ ls -l /mnt/EFI/GRUB/grubx64.efi</pre>
 --part 5 \
 --label "Arch Grub" \
 --loader "\EFI\GRUB\grubx64.efi"</pre>
-      <img src="efibootmgr.png" alt="efibootmgr for create boot entry" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">      
+      <img src="efibootmgr.png" alt="efibootmgr for create boot entry" class="img-full">
       <p>Setelah itu, kita masukkan perintah:</p>
       <pre>sudo efibootmgr -o 0002</pre>
       <p>Sedikit catatan, pada efibootmgr create, bagian --part ubah dengan nomor partisi yang sesuai, misal partisi EFI mu adalah /dev/nvme0n1p3, maka masukkan angka 3. Lalu bagian label bebas sih. Dan saat menggunakan efibootmgr -o, sesuaikan dengan nomor boot entrynya, di sini boot entrynya adalah 0002, maka cukup masukkan perintah di atas.</p>
       <p>Step terakhir, kita perlu restart laptop atau komputer kita, nanti disuruh mencabut flashdisk jadi cabut saja. Buka halaman BIOS, pada bagian Boot, ubah urutan boot dengan menekan F5 atau F6 tergantung jenis laptopnya.</p>
-      <img src="boot.png" alt="BIOS boot menu" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="boot.png" alt="BIOS boot menu" class="img-full">
       <p>Aku sebenarnya agak bingung dengan nama urutan boot di laptopku, entah kenapa menggunakan nama dengan tanda *, Jujur saja aku tak tahu cara mengubah namanya, jadi jika punyamu berbeda, maka sesuaikanlah.</p>
       <p>Setelah itu, save changes dan exit. BOOM! boot menu kembali muncul, kau bisa testing dengan masuk ke os arch dan windows secara bergiliran.</p>
       <p>Baca Juga: <a href="../absolute-arch-linux-experience/" target="_blank">Arch Linux: OS yang tidak sesulit itu</a></p>
-      <img src="bootmenu.png" alt="GRUB boot menu" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="bootmenu.png" alt="GRUB boot menu" class="img-full">
 
       <h2>Kesimpulan</h2>
       <p>Bootloader yang hilang setelah update Windows dapat dipulihkan dengan membuat entry boot baru. Aku agak bingung, kenapa Windows malah menghapus entry bootloadernya? Apakah hanya karena aku menggunakan Arch Linux ketika Windows sedang update? Tidak mungkin kan?. Benar kata orang-orang, update windows malah mengganggu, kalau di Linux bisa di update sesuai keinginan, kapan saja. Terima kasih kepada Windows karena melakukan hal ini, setidaknya aku belajar hal baru. Omong-omong ini kejadian yang kedua kalinya loh! Dulu yang pertama juga karena update windows, jadi siap-siap kalau terjadi lagi.</p>

@@ -95,23 +95,23 @@
       <p>Pada artikel ini, kita akan membahas cara menggunakan Google Search Console, hingga alasan kita harus menggunakannya.</p>
       
       <h2>Google Search Console</h2>
-      <img src="image.png" alt="Tampilan halaman utama website google search engine" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="image.png" alt="Tampilan halaman utama website google search engine" class="img-full">
       <p>Pernahkah kau menyadari bahwa website yang kau buat sebenarnya tidak terlihat oleh mesin pencari? Meskipun website kita bisa diakses oleh pengguna, belum tentu ia muncul ketika di cari dalam mesin pencarian. Karena itulah, Google Search Console digunakan.</p>
       <p>Tak percaya? coba masukkan websitemu di search engine manapun, yang muncul paling atas hampir pasti bukan websitemu. Untuk mengecek apakah website kita bisa diakses sebenarnya cukup mudah, masukkan:</p>
       <pre>site:namawebsite.com</pre>
       <p>Di mesin pencarian. Jika muncul list seperti pada gambar, itu artinya website kita sudah dapat dicari oleh google, tetapi kalau belum, waktunya gunakan Google Search Console.</p>
       <p>Baca Juga: <a href="../search-engine-optimization/" target="_blank">SEO: Berusaha diketahui oleh mesin pencari</a></p>
-      <img src="pencarian-google.png" alt="hasil pencarian google dengan site:namawebsite.com" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="pencarian-google.png" alt="hasil pencarian google dengan site:namawebsite.com" class="img-full">
 
       <h2>Cara menggunakan Google Search Console</h2>
       <p>Untuk mulai menggunakan Google Search Console, kau perlu masuk ke halaman utama website <a href="https://search.google.com/search-console/about" target="_blank">Google Search Console</a>. Di tengah halaman, terdapat tombol "Mulai Sekarang". Kau harus login dulu jadi login saja dengan akun googlemu. Setelah login, klik tambahkan properti dan akan muncul pop up seperti gambar di bawah.</p>
-      <img src="property.png" alt="Memilih jenis properti pada GSC" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="property.png" alt="Memilih jenis properti pada GSC" class="img-full">
       <p>Di sini ada dua opsi yaitu domain dan awalan URL. Di sini aku menggunakan awalan URL karena di awal-awal aku membuat website ini, aku menggunakan Vercel untuk hosting dan belum punya domain sendiri (rangs.blog), jadi masukkan saja misalnya:</p>
       <pre>https://namawebsite.vercel.app</pre>
       <p>Setelah itu, klik lanjutkan. Jika akan ada pop up tambahan jika kau tidak menambahkan Google Tag ke dalam websitemu, pop up tersebut bertujuan untuk memastikan kepemilikan website. Jika kau sudah memasukkan Google Tag, nanti akan otomatis terverifikasi. Contoh dari Google Tag:</p>
       <pre><code>&lt;script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"&gt;&lt;/script&gt;</code></pre>
       <p>Setelah selesai dengan masalah verifikasi, kau akan masuk ke halaman utama Google Search Console seperti gambar di bawah.</p>
-      <img src="halaman-utama-gsc.png" alt="Halaman utama Google Search Console" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="halaman-utama-gsc.png" alt="Halaman utama Google Search Console" class="img-full">
       <p>Di bagian kiri, kau akan melihat menu navigasi yang berisi berbagai fitur Google Search Console. Yang paling penting adalah menu peta situs. Coba kau klik bagian itu, lalu akan muncul opsi untuk menambahkan peta situs. Di sana kau tinggal masukkan peta situsmu.</p>
       <p>Apa itu peta situs? peta situs atau file sitemap.xml adalah file yang berisi daftar halaman-halaman di websitemu. Semua halaman yang ingin bisa dicari oleh google harus dimasukkan ke dalam file sitemap.xml ini. Contoh dari sitemap.xml:</p>
       <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
@@ -126,7 +126,7 @@
     &lt;/url&gt;
 &lt;/urlset&gt;</code></pre>
       <p>Tinggal masukkan saja file sitemap.xml-nya dan akan diminta untuk menunggu sekitar 2 minggu.</p>
-      <img src="peta-situs.png" alt="Peta Situs" style="display:block;width:100%;height:auto;border-radius:8px;margin:24px auto;">
+      <img src="peta-situs.png" alt="Peta Situs" class="img-full">
       <p>Selesai, kau tinggal menunggu verifikasi dari Google. Jika ingin melihat halaman yang tidak diindeks, masuk kebagian halaman dan scroll ke bawah hingga menemukan bagian "Penyebab halaman tidak diindeks", klik saja halaman yang tidak diindeks dan nanti akan diberitahu alasannya. Dan jika ingin cek lagi apakah website benar-benar bisa dicari, cukup masukkan perintah sebelumnya di pencarian google. yang ini:</p>
       <pre>site:namawebsite.com</pre>
       <p>Jika muncul list, berarti website kita sudah bisa dicari oleh google. Oh, dan satu hal lagi, sitemap.xml harus berdampingan dengan file robots.txt agar benar-benar bisa dicari atau dideteksi oleh bot google. Kira-kira isi robots.txt seperti berikut:</p>
