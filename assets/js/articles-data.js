@@ -373,6 +373,17 @@ const ARTICLES = [
       date: "2026-12-23",
       readTime: "8 min",
       url: "/articles/google-pagespeed-insights/"
+  },
+  {
+    id: 35,
+      title: "Memahami lebih dalam tentang perangkat lunak",
+      slug: "memahami-perangkat-lunak",
+      summary: "Apa itu perangkat lunak? Kita bahas di artikel ini.",
+      category: "technology",
+      tags: ["software", "hardware", "aplikasi"],
+      date: "2026-12-24",
+      readTime: "4 min",
+      url: "/articles/memahami-perangkat-lunak/"
   }
 ];
 
