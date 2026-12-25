@@ -635,9 +635,43 @@ function initArts() {
   renderGallery();
 }
 
+function getArticleSlug() {
+  const segments = window.location.pathname.split('/').filter(Boolean);
+  const articlesIndex = segments.findIndex(segment => decodeURIComponent(segment).toLowerCase() === 'articles');
+  if (articlesIndex === -1 || !segments[articlesIndex + 1]) return '';
+
+  return decodeURIComponent(segments[articlesIndex + 1]);
+}
+
+function initRelatedArticles() {
+  const container = document.getElementById('relatedList');
+  if (!container || typeof ARTICLES === 'undefined') return;
+
+  const slug = getArticleSlug();
+  if (!slug) return;
+
+  const related = ARTICLES.filter(article => article.slug !== slug)
+    .sort(() => Math.random() - 0.5)
+    .slice(0, 4);
+
+  related.forEach(article => {
+    const card = document.createElement('div');
+    card.className = 'card';
+    card.style.cursor = 'pointer';
+    card.innerHTML = `
+          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
+          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
+          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
+        `;
+    card.addEventListener('click', () => { window.location.href = article.url; });
+    container.appendChild(card);
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   setNavActive();
   initMobileMenu();
   initDashboard();
   initArts();
+  initRelatedArticles();
 });

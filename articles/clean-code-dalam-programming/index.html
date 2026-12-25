@@ -255,25 +255,5 @@ NILaI = 1</code></pre>
 
   <script src="../../assets/js/articles-data.js"></script>
   <script src="../../assets/js/main.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      if (typeof ARTICLES === 'undefined') return;
-      const related = ARTICLES.filter(a => a.slug !== 'clean-code-dalam-programming')
-        .sort(() => Math.random() - 0.5).slice(0, 4);
-      const container = document.getElementById('relatedList');
-      related.forEach(article => {
-        const card = document.createElement('div');
-        card.className = 'card';
-        card.style.cursor = 'pointer';
-        card.innerHTML = `
-          <div style="font-family:var(--font-mono);font-size:11px;color:var(--text-muted);margin-bottom:6px;">${article.date} · [${article.category}]</div>
-          <div class="card-title" style="font-size:14px;margin-bottom:6px;">${article.title}</div>
-          <div class="card-body" style="font-size:13px;">${article.summary.substring(0,80)}…</div>
-        `;
-        card.addEventListener('click', () => { window.location.href = article.url; });
-        container.appendChild(card);
-      });
-    });
-  </script>
 </body>
 </html>
