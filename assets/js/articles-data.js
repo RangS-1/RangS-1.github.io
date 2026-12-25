@@ -406,6 +406,17 @@ const ARTICLES = [
       date: "2026-12-25",
       readTime: "3 min",
       url: "/articles/apa-itu-interpreter/"
+  },
+  {
+    id: 38,
+      title: "Prinsip dalam membuat folder yang rapi",
+      slug: "struktur-folder-rapi",
+      summary: "Penjelasan lengkap dalam membuat folder yang rapi dan mudah digunakan.",
+      category: "technology",
+      tags: ["folder", "directory", "file"],
+      date: "2026-12-25",
+      readTime: "8 min",
+      url: "/articles/struktur-folder-rapi/"
   }
 ];
 
