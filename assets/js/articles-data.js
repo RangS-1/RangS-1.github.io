@@ -439,6 +439,17 @@ const ARTICLES = [
       date: "2026-12-26",
       readTime: "4 min",
       url: "/articles/open-source-software/"
+  },
+  {
+    id: 41,
+      title: "Seberapa berpengaruh Muscle Memory di dalam game?",
+      slug: "muscle-memory-game",
+      summary: "Bagaimana muscle memory bekerja dan bermanfaat dalam bermain game? kita bahas di artikel ini.",
+      category: "game",
+      tags: ["muscle memory", "game", "celeste"],
+      date: "2026-12-27",
+      readTime: "5 min",
+      url: "/articles/muscle-memory-game/"
   }
 ];
 
