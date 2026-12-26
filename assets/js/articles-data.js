@@ -428,6 +428,17 @@ const ARTICLES = [
       date: "2026-12-26",
       readTime: "7 min",
       url: "/articles/tips-memenangkan-game-among-us/"
+  },
+  {
+    id: 40,
+      title: "Open Source: Berkembang dengan dukungan dan niat",
+      slug: "open-source-software",
+      summary: "Apa itu Open Source? kenapa berkembang begitu cepat? kita bahas di artikel ini.",
+      category: "technology",
+      tags: ["open source", "software", "linux"],
+      date: "2026-12-26",
+      readTime: "4 min",
+      url: "/articles/open-source-software/"
   }
 ];
 
