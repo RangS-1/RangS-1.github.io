@@ -417,6 +417,17 @@ const ARTICLES = [
       date: "2026-12-25",
       readTime: "8 min",
       url: "/articles/struktur-folder-rapi/"
+  },
+  {
+    id: 39,
+      title: "Tips memenangkan game among us disemua role",
+      slug: "tips-memenangkan-game-among-us",
+      summary: "Trik dasar namun efektif yang dapat membantu dalam memenangkan game among us.",
+      category: "game",
+      tags: ["among us", "game", "manipulative"],
+      date: "2026-12-26",
+      readTime: "7 min",
+      url: "/articles/tips-memenangkan-game-among-us/"
   }
 ];
 
