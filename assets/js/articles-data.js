@@ -34,7 +34,7 @@ const ARTICLES = [
     url: "/articles/programming-yang-sebenarnya/"
   },
   {
-  id: 4,
+    id: 4,
     title: "Terminal: Kawan Sejati Programmer",
     slug: "terminal-sang-kawan-programmer",
     summary: "Terminal tidak unggul karena UI yang cantik, tapi unggul karena efisiensinya.",
@@ -45,7 +45,7 @@ const ARTICLES = [
     url: "/articles/terminal-sang-kawan-programmer/"
   },
   {
-  id: 5,
+    id: 5,
     title: "Android Studio: Pengalaman Pahit Manisnya Android Developer",
     slug: "android-studio-experience",
     summary: "Bagaimana cara kerja dari Android Studio? Seperti apa rasanya?",
@@ -56,7 +56,7 @@ const ARTICLES = [
     url: "/articles/android-studio-experience/"
   },
   {
-  id: 6,
+    id: 6,
     title: "The Bird Song: Menyelami Makna Lagu dan Teori Musik di Baliknya",
     slug: "the-bird-song",
     summary: "Apa yang membuat lagu ini begitu menyentuh hati? Begitu berbeda dengan lagu cinta lainnya?",
@@ -67,7 +67,7 @@ const ARTICLES = [
     url: "/articles/the-bird-song/"
   },
   {
-  id: 7,
+    id: 7,
     title: "Arch User Repository: Pengalaman ekosistem AUR di Arch Linux",
     slug: "arch-user-repository",
     summary: "Pengalaman menggunakan AUR, cara kerja dibaliknya dan membuat package sendiri sebagai pengguna Arch Linux",
@@ -78,7 +78,7 @@ const ARTICLES = [
     url: "/articles/arch-user-repository/"
   },
   {
-  id: 8,
+    id: 8,
     title: "KDE Plasma: Desktop Environment paling user friendly untuk Linux",
     slug: "kde-plasma-experience",
     summary: "Pengalaman menggunakan KDE Plasma, Kelebihan dan Kekurangannya dibahas di sini!",
@@ -89,7 +89,7 @@ const ARTICLES = [
     url: "/articles/kde-plasma-experience/"
   },
   {
-  id: 9,
+    id: 9,
     title: "Root: Mode paling berbahaya di Linux",
     slug: "mode-root-linux",
     summary: "Penjelasan lengkap tentang mode root di Linux, kegunaannya sampai bahayanya jika tidak berhati-hati.",
@@ -100,7 +100,7 @@ const ARTICLES = [
     url: "/articles/mode-root-linux/"
   },
   {
-  id: 10,
+    id: 10,
     title: "Git: Sang pengontrol versi terbaik andalan programmer",
     slug: "git-sang-pengontrol",
     summary: "Apa itu Git? seberapa penting ia bagi developer? kita bahas lengkap di artikel ini.",
@@ -111,7 +111,7 @@ const ARTICLES = [
     url: "/articles/git-sang-pengontrol/"
   },
   {
-  id: 11,
+    id: 11,
     title: "Linux: Sistem Operasi yang bukan sistem operasi",
     slug: "linux-adalah-kernel",
     summary: "Apa itu Linux? seberapa penting ia bagi pengguna? Apakah ia bisa disebut sebagai sistem operasi?",
@@ -122,7 +122,7 @@ const ARTICLES = [
     url: "/articles/linux-adalah-kernel/"
   },
   {
-  id: 12,
+    id: 12,
     title: "FreeBSD: Nenek moyang dari MacOS",
     slug: "freebsd-sang-nenek-moyang-macos",
     summary: "Apa itu FreeBSD? seberapa penting ia bagi masa depan Apple? kita bahas lengkap di artikel ini.",
@@ -133,7 +133,7 @@ const ARTICLES = [
     url: "/articles/freebsd-sang-nenek-moyang-macos/"
   },
   {
-  id: 13,
+    id: 13,
     title: "Bash: Mencoba scripting terminal dengan Bash",
     slug: "bash-scripting",
     summary: "Apa itu Bash? Bagaimana ia menjadi andalan developer dalam pekerjaan yang diulang-ulang?",
@@ -144,7 +144,7 @@ const ARTICLES = [
     url: "/articles/bash-scripting/"
   },
   {
-  id: 14,
+    id: 14,
     title: "Winget: Mencoba ekosistem package manager di Windows",
     slug: "winget-package-manager",
     summary: "Apa itu Winget? Bagaimana cara mengirim package ke Winget? kita bahas lengkap di artikel ini.",
@@ -155,7 +155,7 @@ const ARTICLES = [
     url: "/articles/winget-package-manager/"
   },
   {
-  id: 15,
+    id: 15,
     title: "Pull Request: memahami ekosistem open source di github",
     slug: "memahami-pull-request",
     summary: "Apa itu Pull Request? Mengapa penting bagi software open source? kita bahas lengkap di artikel ini.",
@@ -166,7 +166,7 @@ const ARTICLES = [
     url: "/articles/memahami-pull-request/"
   },
   {
-  id: 16,
+    id: 16,
     title: "Debugging: kemampuan memahami masalah dengan logika",
     slug: "debugging-dalam-programming",
     summary: "Apa itu Debugging? Mengapa sangat sulit untuk developer pemula? kita bahas di artikel ini.",
@@ -177,7 +177,7 @@ const ARTICLES = [
     url: "/articles/debugging-dalam-programming/"
   },
   {
-  id: 17,
+    id: 17,
     title: "Code Reading: kemampuan memahami kode hanya dengan melihat kode",
     slug: "skill-code-reading",
     summary: "Apa itu Code Reading? Mengapa sangat penting bagi developer? kita bahas di artikel ini.",
@@ -188,7 +188,7 @@ const ARTICLES = [
     url: "/articles/skill-code-reading/"
   },
   {
-  id: 18,
+    id: 18,
     title: "Visual Studio Code: Text Editor open source buatan Microsoft",
     slug: "visual-studio-code",
     summary: "Apa itu Visual Studio Code? Mengapa sangat sering dipakai oleh developer? kita bahas di artikel ini.",
@@ -199,7 +199,7 @@ const ARTICLES = [
     url: "/articles/visual-studio-code/"
   },
   {
-  id: 19,
+    id: 19,
     title: "Clean Code: membuat kode standar tanpa kerumitan",
     slug: "clean-code-dalam-programming",
     summary: "Apa itu Clean Code? Bagaimana cara melakukannya? kita bahas di artikel ini.",
@@ -210,7 +210,7 @@ const ARTICLES = [
     url: "/articles/clean-code-dalam-programming/"
   },
   {
-  id: 20,
+    id: 20,
     title: "PATH: memahami environment variable di setiap sistem operasi",
     slug: "path-environment-variable",
     summary: "Apa itu PATH? Apakah setiap sistem operasi berbeda? kita bahas di artikel ini.",
@@ -221,7 +221,7 @@ const ARTICLES = [
     url: "/articles/path-environment-variable/"
   },
   {
-  id: 21,
+    id: 21,
     title: "Javascript: Bahasa pemrograman dengan ekosistem terluas",
     slug: "bahasa-pemrograman-javascript",
     summary: "Apa itu Javascript? Kenapa memiliki ekosistem yang luas? kita bahas di artikel ini.",
@@ -232,7 +232,7 @@ const ARTICLES = [
     url: "/articles/bahasa-pemrograman-javascript/"
   },
   {
-  id: 22,
+    id: 22,
     title: "The Winner Takes It All: Musik yang bukan untuk seorang pemenang",
     slug: "the-winner-takes-it-all",
     summary: "Apa itu The Winner Takes It All? Mengapa lagu ini begitu terkenal? kita bahas di artikel ini.",
@@ -243,7 +243,7 @@ const ARTICLES = [
     url: "/articles/the-winner-takes-it-all/"
   },
   {
-  id: 23,
+    id: 23,
     title: "MVC: 3 komponen arsitektur yang paling matang",
     slug: "model-view-controller",
     summary: "Apa itu MVC? Bagaimana cara implementasinya? kita bahas di artikel ini.",
@@ -254,7 +254,7 @@ const ARTICLES = [
     url: "/articles/model-view-controller/"
   },
   {
-  id: 24,
+    id: 24,
     title: "Lisensi Open Source: Aturan resmi dari OSI",
     slug: "lisensi-open-source",
     summary: "Apa itu Lisensi? Kenapa sangat penting dalam ekosistem Open Source? kita bahas di artikel ini.",
@@ -265,7 +265,7 @@ const ARTICLES = [
     url: "/articles/lisensi-open-source/"
   },
   {
-  id: 25,
+    id: 25,
     title: "HTML: Sang fondasi website",
     slug: "html-sang-fondasi-website",
     summary: "Apa itu HTML? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
@@ -276,7 +276,7 @@ const ARTICLES = [
     url: "/articles/html-sang-fondasi-website/"
   },
   {
-  id: 26,
+    id: 26,
     title: "OmniBox: Fitur paling efisien dari sebuah browser",
     slug: "omnibox-pada-browser",
     summary: "Apa itu OmniBox? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
@@ -287,7 +287,7 @@ const ARTICLES = [
     url: "/articles/omnibox-pada-browser/"
   },
   {
-  id: 27,
+    id: 27,
     title: "CSS: Seni mendesain website",
     slug: "css-sebagai-seni",
     summary: "Apa itu CSS? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
@@ -298,7 +298,7 @@ const ARTICLES = [
     url: "/articles/css-sebagai-seni/"
   },
   {
-  id: 28,
+    id: 28,
     title: "Touch Typing: Belajar mengetik tanpa melihat keyboard",
     slug: "belajar-touch-typing",
     summary: "Apa itu Touch Typing? Bagaimana cara melakukannya secara efisien? kita bahas di artikel ini.",
@@ -309,7 +309,7 @@ const ARTICLES = [
     url: "/articles/belajar-touch-typing/"
   },
   {
-  id: 29,
+    id: 29,
     title: "SEO: Berusaha diketahui oleh mesin pencari",
     slug: "search-engine-optimization",
     summary: "Apa itu SEO? Bagaimana cara menggunakannya? kita bahas di artikel ini.",
@@ -320,7 +320,7 @@ const ARTICLES = [
     url: "/articles/search-engine-optimization/"
   },
   {
-  id: 30,
+    id: 30,
     title: "Cara mengatasi bootloader GRUB hilang setelah update windows",
     slug: "bootloader-hilang-setelah-update-windows",
     summary: "Mengatasi permasalahan bootloader GRUB hilang setelah update windows",
@@ -332,124 +332,124 @@ const ARTICLES = [
   },
   {
     id: 31,
-      title: "Mengatasi permission denied pada linux",
-      slug: "mengatasi-error-permission-denied",
-      summary: "Cara mengatasi permasalahan permission denied pada linux",
-      category: "technology",
-      tags: ["permission", "linux", "error"],
-      date: "2026-12-20",
-      readTime: "23 min",
-      url: "/articles/mengatasi-error-permission-denied/"
+    title: "Mengatasi permission denied pada linux",
+    slug: "mengatasi-error-permission-denied",
+    summary: "Cara mengatasi permasalahan permission denied pada linux",
+    category: "technology",
+    tags: ["permission", "linux", "error"],
+    date: "2026-12-20",
+    readTime: "23 min",
+    url: "/articles/mengatasi-error-permission-denied/"
   },
   {
     id: 32,
-      title: "Lebih baik menggunakan controller atau keyboard untuk game platforming?",
-      slug: "controller-dan-keyboard-game-platforming",
-      summary: "Manakah yang lebih baik diantara controller dan keyboard untuk bermain game platforming? Kita bahas di artikel ini.",
-      category: "game",
-      tags: ["celeste", "platforming", "controller"],
-      date: "2026-12-21",
-      readTime: "5 min",
-      url: "/articles/controller-dan-keyboard-game-platforming/"
+    title: "Lebih baik menggunakan controller atau keyboard untuk game platforming?",
+    slug: "controller-dan-keyboard-game-platforming",
+    summary: "Manakah yang lebih baik diantara controller dan keyboard untuk bermain game platforming? Kita bahas di artikel ini.",
+    category: "game",
+    tags: ["celeste", "platforming", "controller"],
+    date: "2026-12-21",
+    readTime: "5 min",
+    url: "/articles/controller-dan-keyboard-game-platforming/"
   },
   {
     id: 33,
-      title: "Google Search Console: Alat gratis untuk mengoptimalkan website",
-      slug: "google-search-console",
-      summary: "Google Search Console adalah alat gratis yang membantu Anda mengoptimalkan website Anda agar lebih baik dalam pencarian. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
-      category: "technology",
-      tags: ["google", "search console", "seo"],
-      date: "2026-12-22",
-      readTime: "5 min",
-      url: "/articles/google-search-console/"
+    title: "Google Search Console: Alat gratis untuk mengoptimalkan website",
+    slug: "google-search-console",
+    summary: "Google Search Console adalah alat gratis yang membantu Anda mengoptimalkan website Anda agar lebih baik dalam pencarian. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["google", "search console", "seo"],
+    date: "2026-12-22",
+    readTime: "5 min",
+    url: "/articles/google-search-console/"
   },
   {
     id: 34,
-      title: "Google PageSpeed Insights: Alat gratis untuk mengukur kecepatan website",
-      slug: "google-pagespeed-insights",
-      summary: "Google PageSpeed Insights adalah alat gratis yang membantu Anda mengukur kecepatan website Anda. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
-      category: "technology",
-      tags: ["google", "pagespeed", "performance"],
-      date: "2026-12-23",
-      readTime: "8 min",
-      url: "/articles/google-pagespeed-insights/"
+    title: "Google PageSpeed Insights: Alat gratis untuk mengukur kecepatan website",
+    slug: "google-pagespeed-insights",
+    summary: "Google PageSpeed Insights adalah alat gratis yang membantu Anda mengukur kecepatan website Anda. Bagaimana cara menggunakannya? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["google", "pagespeed", "performance"],
+    date: "2026-12-23",
+    readTime: "8 min",
+    url: "/articles/google-pagespeed-insights/"
   },
   {
     id: 35,
-      title: "Memahami lebih dalam tentang perangkat lunak",
-      slug: "memahami-perangkat-lunak",
-      summary: "Apa itu perangkat lunak? Kita bahas di artikel ini.",
-      category: "technology",
-      tags: ["software", "hardware", "aplikasi"],
-      date: "2026-12-24",
-      readTime: "4 min",
-      url: "/articles/memahami-perangkat-lunak/"
+    title: "Memahami lebih dalam tentang perangkat lunak",
+    slug: "memahami-perangkat-lunak",
+    summary: "Apa itu perangkat lunak? Kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["software", "hardware", "aplikasi"],
+    date: "2026-12-24",
+    readTime: "4 min",
+    url: "/articles/memahami-perangkat-lunak/"
   },
   {
     id: 36,
-      title: "Apa itu Compiler?",
-      slug: "apa-itu-compiler",
-      summary: "Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.",
-      category: "technology",
-      tags: ["compiler", "interpreter", "software"],
-      date: "2026-12-24",
-      readTime: "6 min",
-      url: "/articles/apa-itu-compiler/"
+    title: "Apa itu Compiler?",
+    slug: "apa-itu-compiler",
+    summary: "Penjelasan lengkap tentang compiler dalam dunia programming, serta memahami teknologi dibaliknya.",
+    category: "technology",
+    tags: ["compiler", "interpreter", "software"],
+    date: "2026-12-24",
+    readTime: "6 min",
+    url: "/articles/apa-itu-compiler/"
   },
   {
     id: 37,
-      title: "Apa itu Interpreter?",
-      slug: "apa-itu-interpreter",
-      summary: "Penjelasan lengkap tentang Interpreter dalam dunia programming, serta fungsinya dan teknologi dibaliknya.",
-      category: "technology",
-      tags: ["interpreter", "programming", "software"],
-      date: "2026-12-25",
-      readTime: "3 min",
-      url: "/articles/apa-itu-interpreter/"
+    title: "Apa itu Interpreter?",
+    slug: "apa-itu-interpreter",
+    summary: "Penjelasan lengkap tentang Interpreter dalam dunia programming, serta fungsinya dan teknologi dibaliknya.",
+    category: "technology",
+    tags: ["interpreter", "programming", "software"],
+    date: "2026-12-25",
+    readTime: "3 min",
+    url: "/articles/apa-itu-interpreter/"
   },
   {
     id: 38,
-      title: "Prinsip dalam membuat folder yang rapi",
-      slug: "struktur-folder-rapi",
-      summary: "Penjelasan lengkap dalam membuat folder yang rapi dan mudah digunakan.",
-      category: "technology",
-      tags: ["folder", "directory", "file"],
-      date: "2026-12-25",
-      readTime: "8 min",
-      url: "/articles/struktur-folder-rapi/"
+    title: "Prinsip dalam membuat folder yang rapi",
+    slug: "struktur-folder-rapi",
+    summary: "Penjelasan lengkap dalam membuat folder yang rapi dan mudah digunakan.",
+    category: "technology",
+    tags: ["folder", "directory", "file"],
+    date: "2026-12-25",
+    readTime: "8 min",
+    url: "/articles/struktur-folder-rapi/"
   },
   {
     id: 39,
-      title: "Tips memenangkan game among us disemua role",
-      slug: "tips-memenangkan-game-among-us",
-      summary: "Trik dasar namun efektif yang dapat membantu dalam memenangkan game among us.",
-      category: "game",
-      tags: ["among us", "game", "manipulative"],
-      date: "2026-12-26",
-      readTime: "7 min",
-      url: "/articles/tips-memenangkan-game-among-us/"
+    title: "Tips memenangkan game among us disemua role",
+    slug: "tips-memenangkan-game-among-us",
+    summary: "Trik dasar namun efektif yang dapat membantu dalam memenangkan game among us.",
+    category: "game",
+    tags: ["among us", "game", "manipulative"],
+    date: "2026-12-26",
+    readTime: "7 min",
+    url: "/articles/tips-memenangkan-game-among-us/"
   },
   {
     id: 40,
-      title: "Open Source: Berkembang dengan dukungan dan niat",
-      slug: "open-source-software",
-      summary: "Apa itu Open Source? kenapa berkembang begitu cepat? kita bahas di artikel ini.",
-      category: "technology",
-      tags: ["open source", "software", "linux"],
-      date: "2026-12-26",
-      readTime: "4 min",
-      url: "/articles/open-source-software/"
+    title: "Open Source: Berkembang dengan dukungan dan niat",
+    slug: "open-source-software",
+    summary: "Apa itu Open Source? kenapa berkembang begitu cepat? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["open source", "software", "linux"],
+    date: "2026-12-26",
+    readTime: "4 min",
+    url: "/articles/open-source-software/"
   },
   {
     id: 41,
-      title: "Seberapa berpengaruh Muscle Memory di dalam game?",
-      slug: "muscle-memory-game",
-      summary: "Bagaimana muscle memory bekerja dan bermanfaat dalam bermain game? kita bahas di artikel ini.",
-      category: "game",
-      tags: ["muscle memory", "game", "celeste"],
-      date: "2026-12-27",
-      readTime: "5 min",
-      url: "/articles/muscle-memory-game/"
+    title: "Seberapa berpengaruh Muscle Memory di dalam game?",
+    slug: "muscle-memory-game",
+    summary: "Bagaimana muscle memory bekerja dan bermanfaat dalam bermain game? kita bahas di artikel ini.",
+    category: "game",
+    tags: ["muscle memory", "game", "celeste"],
+    date: "2026-12-27",
+    readTime: "5 min",
+    url: "/articles/muscle-memory-game/"
   }
 ];
 
