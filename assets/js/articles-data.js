@@ -450,6 +450,17 @@ const ARTICLES = [
     date: "2026-12-27",
     readTime: "5 min",
     url: "/articles/muscle-memory-game/"
+  },
+  {
+    id: 42,
+    title: "Menggunakan metode PARA untuk mengatur file",
+    slug: "para-file-organizing-method",
+    summary: "Bagaimana cara menggunakan metode PARA untuk mengorganisir suatu file? kita bahas singkat di artikel ini.",
+    category: "technology",
+    tags: ["PARA", "file", "organisir"],
+    date: "2026-12-28",
+    readTime: "5 min",
+    url: "/articles/para-file-organizing-method/"
   }
 ];
 
