@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cara push proyek aplikasi ke Github — ./RangS Blog</title>
+  <meta name="description" content="Bagaimana cara menyimpan proyek aplikasi ke github? kita bahas singkat di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/push-proyek-github/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="Cara push proyek aplikasi ke Github">
+  <meta property="og:description" content="Bagaimana cara menyimpan proyek aplikasi ke github? kita bahas singkat di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/push-proyek-github/github.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cara push proyek aplikasi ke Github">
+  <meta name="twitter:description" content="Bagaimana cara menyimpan proyek aplikasi ke github? kita bahas singkat di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/push-proyek-github/github.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"BlogPosting",
+    "headline":"Cara push proyek aplikasi ke Github",
+    "description":"Penjelasan lengkap tentang cara push proyek aplikasi ke github.",
+    "author":{
+      "@type":"Person",
+      "name":"RangS"
+    },
+    "datePublished":"2026-12-29",
+    "dateModified":"2026-12-29",
+    "keywords":[
+      "Github",
+      "Git",
+      "Project"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-12-29</span>
+        <span>·</span>
+        <span>5 min read</span>
+      </div>
+      <h1 class="article-headline">Cara push proyek aplikasi ke Github</h1>
+      <p class="article-summary">Bagaimana cara menyimpan proyek aplikasi ke github? kita bahas singkat di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#Github</span>
+        <span class="tag">#Git</span>
+        <span class="tag">#Projects</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Github</h2>
+      <p>Github adalah tempat penyimpanan file berbasis cloud yang digunakan untuk menyimpan proyek terutama proyek aplikasi. Bayangkan seperti Google Drive khusus untuk programmer yang bisa melihat perubahan kode proyek melalui Git.</p>
+      <p>Pada artikel ini, kita akan bahas tentang cara push atau upload proyek kita ke github.</p>
+      <img src="github.png" alt="Tampilan awal github" class="img-full">
+
+      <h2>Git</h2>
+      <p>Sebelum ke cara push proyek ke github, kau harus mengerti dulu apa itu Git. Git adalah version control system yang digunakan untuk mengontrol versi dan setiap perubahan yang terjadi di dalam sebuah proyek. Kau bisa baca artikel berikut untuk pelajari lebih lanjut: <a href="../git-sang-pengontrol/">Git: Sang pengontrol versi terbaik andalan programmer</a></p>
+
+      <h2>Cara push proyek ke Github</h2>
+      <p>Setelah mengerti dengan Git dan menggunakannya, saatnya kita bahas cara push proyek ke github. Begini langkahnya:</p>
+      <h3>1. Buat repository baru</h3>
+      <p>Tentunya kau harus buat akun github dulu sebelum menggunakannya. Setelahnya, di sebelah kanan atas, terdapat tombol plus, klik dan pilih new repository. Sedikit cara efisien, pada omnibox ketik saja github.com/new . Nanti tampilannya akan sama seperti gambar di bawah.</p>
+      <img src="github-new.png" alt="Tampilan form untuk membuat repositori baru di Github" class="img-full">
+      <p>Setelahnya tinggal masukkan saja:</p>
+      <ul>
+        <li>Repository Name</li>
+        <li>Description</li>
+        <li>Visibility</li>
+      </ul>
+      <p>Untuk saat ini, jangan centang Add README, Add .gitignore, Add license, dan lainnya. Karena aku yakin kau belum mengerti dengan git merge conflict, jadi jangan di centang dulu ya. Setelah selesai, nanti akan ada tampilan seperti gambar di bawah.</p>
+      <img src="github-repository.png" alt="Tampilan kosong repository github yang belum di push" class="img-full">
+      <h3>2. Ubah branch menjadi main</h3>
+      <p>Secara default, branch git bernama master, sehingga github menyarankan untuk mengubahnya menjadi main dengan memasukkan perintah berikut di terminal:</p>
+      <pre><code>git branch -M main</code></pre>
+      <h3>3. Tambahkan remote origin</h3>
+      <p>Setelah mengubah branch, tambahkan remote origin dengan perintah:</p>
+      <pre><code>git remote add origin https://github.com/username/repository-name.git</code></pre>
+      <h3>4. Masukkan perintah push</h3>
+      <p>Masukkan perintah berikut untuk push ke github:</p>
+      <pre><code>git push -u origin main</code></pre>
+      <p>Biasanya, kau akan diminta untuk login github jika git belum tersambung. Setelah login, akan muncul output seperti:</p>
+      <pre><code>Enumerating objects: 87, done.
+Counting objects: 100% (87/87), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (70/70), done.
+Writing objects: 100% (87/87), 72.95 KiB | 3.65 MiB/s, done.
+Total 87 (delta 8), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (8/8), done.
+To https://github.com/RangS-1/test-github.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.</code></pre>
+      <p>Setelah itu, coba cek repositori di github. Jika sudah seperti pada gambar di bawah, artinya proyek sudah di push ke github.</p>
+      <img src="github-repo-done.png" alt="Tampilan repo github yang sudah di push dengan git" class="img-full">
+
+      <h2>Kesimpulan</h2>
+      <p>Github adalah platform yang digunakan untuk menyimpan proyek entah itu proyek aplikasi atau proyek lainnya dengan cara memasukkan perintah push dengan git.</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

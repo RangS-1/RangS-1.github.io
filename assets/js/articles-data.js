@@ -461,6 +461,17 @@ const ARTICLES = [
     date: "2026-12-28",
     readTime: "5 min",
     url: "/articles/para-file-organizing-method/"
+  },
+  {
+    id: 43,
+    title: "Cara push proyek aplikasi ke Github",
+    slug: "push-proyek-github",
+    summary: "Bagaimana cara menyimpan proyek aplikasi ke github? kita bahas singkat di artikel ini.",
+    category: "technology",
+    tags: ["project", "git", "github"],
+    date: "2026-12-29",
+    readTime: "5 min",
+    url: "/articles/push-proyek-github/"
   }
 ];
 
