@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apa itu Node JS? — ./RangS Blog</title>
+  <meta name="description" content="Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.">
+  <link rel="canonical" href="https://rangs.blog/articles/apa-itu-nodejs/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="Apa itu Node JS?">
+  <meta property="og:description" content="Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/apa-itu-nodejs/nodejs.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apa itu Node JS?">
+  <meta name="twitter:description" content="Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/apa-itu-nodejs/nodejs.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Apa itu Node JS?",
+    "description": "Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.",
+    "author": {
+      "@type": "Person",
+      "name": "RangS"
+    },
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "keywords": [
+      "programming",
+      "javascript",
+      "nodejs"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-12-30</span>
+        <span>·</span>
+        <span>6 min read</span>
+      </div>
+      <h1 class="article-headline">Apa itu Node JS?</h1>
+      <p class="article-summary">Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.</p>
+      <div class="article-tags-row">
+        <span class="tag">#programming</span>
+        <span class="tag">#javascript</span>
+        <span class="tag">#nodejs</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Node JS</h2>
+      <p>Node JS adalah Runtime Environment javascript yang digunakan untuk menjalankan kode javascript tanpa bantuan browser.</p>
+      <p>Pada artikel ini, kita akan membahas tentang Node JS.</p>
+      <img src="nodejs.png" alt="Logo NodeJS" class="img-full">
+
+      <h2>Javascript</h2>
+      <p>Kita semua tahu kalau Javascript adalah satu-satunya bahasa pemrograman yang disupport secara native untuk berjalan pada browser, selain WebAssembly yang juga didukung secara native oleh browser.</p>
+      <p>Runtime Javascript pada browser bernama V8. Dari dulu, Javascript tidak bisa dijalankan diluar browser sebelum akhirnya pada 27 Mei 2009, Ryan Dahl menciptakan NodeJS.</p>
+      <p>NodeJS digunakan untuk menjalankan kode javascript secara langsung, mirip seperti python dengan interpreternya.</p>
+      <p>Baca Juga: <a href="../bahasa-pemrograman-javascript/" target="_blank">Javascript: Bahasa pemrograman dengan ekosistem terluas</a></p>
+      
+      <h2>Kelebihan dan Kekurangan NodeJS</h2>
+      <p>Node JS memiliki beberapa kelebihan yaitu:</p>
+      <ul>
+        <li>Satu bahasa untuk front-end dan back-end</li>
+        <li>Cocok untuk lintas platform</li>
+        <li>Ekosistem yang luas</li>
+      </ul>
+      <p>Semenjak adanya NodeJS, Node Package Manager (NPM) yang dibuat pada 12 Januari 2010 membuat ekosistem Javascript sangat membludak. Meski begitu, itu juga bisa menjadi kekurangan karena dapat menyebabkan dependency hell.</p>
+      <p>Berikut kekurangan dari NodeJS:</p>
+      <ul>
+        <li>Dependency Hell</li>
+        <li>Performa yang perlu dipertanyakan</li>
+      </ul>
+      <p>Maksud dari dependency hell adalah jika proyek websitemu menggunakan banyak dependensi (semacam alat tambahan dari Internet), jika dependensi itu hilang atau tidak cocok versinya, ya siap-siap ngejalanin perintah <code>npm install</code> terus menerus dengan harapan selesai diperbaiki. Lalu mengenai performa, adanya NodeJS juga menciptakan framework baru seperti electron yang mana memiliki performa yang perlu dipertanyakan terutama untuk aplikasi desktop. VSCode sendiri menggunakan Electron, kau bisa cek kode VSCode di link github berikut: <a href="https://github.com/microsoft/vscode">vscode</a>.</p>
+      <img src="dependency-hell.png" alt="Dependency Hell Illustration" class="img-full">
+       
+      <h2>Cara menginstall NodeJS</h2>
+      <p>Jika kau pengguna Linux, cukup install dengan package manager distromu.</p>
+      <pre><code># Arch Linux
+sudo pacman -S nodejs
+
+# Debian & Fedora Linux
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.7/install.sh | bash
+\. "$HOME/.nvm/nvm.sh"
+nvm install 26</code></pre>
+      <p>Untuk pengguna Windows, ikuti langkah berikut:</p>
+      <ol>
+        <li type="1">Masuk ke website <a href="https://nodejs.org/id/download">NodeJS</a></li>
+        <li type="1">Buka terminal (Powershell atau CMD)</li>
+        <li type="1">Masukkan perintah: <pre><code># Unduh dan pasang fnm:
+winget install Schniz.fnm
+
+# Unduh dan pasang Node.js:
+fnm install 26
+
+# Pasang Corepack:
+npm install -g corepack
+
+# Unduh dan pasang Yarn:
+corepack enable yarn</code></pre></li>
+      </ol>
+      <p>Untuk cek apakah node js telah terinstall cukup masukkan perintah berikut:</p>
+      <pre>node -v
+npm -v</pre>
+
+      <h2>Cara menjalankan kode javascript dengan Nodejs</h2>
+      <p>Untuk menjalankan kode javascript, cukup buat file javascriptnya, contohnya:</p>
+      <pre><code>// main.js
+console.log("Hello World");</code></pre>
+      <p>Setelahnya, buka terminal tepat di mana kau menyimpan kodenya, lalu masukkan perintah:</p>
+      <pre><code>node nama_file.js</code></pre>
+      <p>Nanti akan menghasilkan output sesuai yang kau inginkan.</p>
+
+      <h2>Kesimpulan</h2>
+      <p>Node JS digunakan untuk menjalankan kode javascript tanpa harus menggunakan browser, jadi ia sangat cocok terutama untuk back-end yang berfungsi di dalam server.</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

@@ -472,6 +472,17 @@ const ARTICLES = [
     date: "2026-12-29",
     readTime: "5 min",
     url: "/articles/push-proyek-github/"
+  },
+  {
+    id: 44,
+    title: "Apa itu Node JS?",
+    slug: "apa-itu-nodejs",
+    summary: "Mengenal apa itu NodeJS, kegunannya hingga cara menginstallnya.",
+    category: "technology",
+    tags: ["programming", "javascript", "nodejs"],
+    date: "2026-12-30",
+    readTime: "6 min",
+    url: "/articles/apa-itu-nodejs/"
   }
 ];
 
