@@ -148,12 +148,43 @@ const ARTS = [
     type: "Abstract",
     description: "Hanya wallpaper abstrak.",
     reference: "none"
+  },
+  {
+    id: 16,
+    artName: "Sunset in the City",
+    date: "2026-12-12",
+    time: "45 Menit",
+    image: "images/desember-2026/sunset-in-the-city.jpeg",
+    type: "View",
+    description: "Gak bisa gambar pemandangan jadi hitamkan saja.",
+    reference: "none"
+  },
+  {
+    id: 17,
+    artName: "Beyond Two World",
+    date: "2026-12-15",
+    time: "6 Jam 31 Menit",
+    image: "images/desember-2026/beyond-two-world.jpeg",
+    type: "Character",
+    description: "Niko OneShot.",
+    reference: "https://pin.it/7preNReWu"
+  },
+  {
+    id: 18,
+    artName: "The Night",
+    date: "2026-12-23",
+    time: "21 Menit",
+    image: "images/desember-2026/the-night.jpeg",
+    type: "View",
+    description: "Harus nulis deskripsi apa ya?",
+    reference: "none"
   }
 ];
 
 const artTypes = [
   { value: "All", label: "semua" },
   { value: "Abstract", label: "#abstract" },
+  { value: "View", label: "#view" },
   { value: "Character", label: "#character" },
   { value: "OC", label: "#OC" },
   { value: "Pixel", label: "#Pixel" }
