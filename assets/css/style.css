@@ -813,6 +813,12 @@ ul, ol {
   padding: 2px 7px;
   border-radius: var(--radius-xs);
   display: inline-block;
+}
+
+.masonry-item-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
   margin-bottom: 4px;
 }
 
@@ -1216,6 +1222,9 @@ ul, ol {
 }
 
 .arts-lightbox-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
   margin-top: 8px;
 }
 
