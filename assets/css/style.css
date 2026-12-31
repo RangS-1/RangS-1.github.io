@@ -774,7 +774,7 @@ ul, ol {
 
 
 .masonry-grid {
-  columns: 3;
+  columns: 4;
   column-gap: 12px;
 }
 
@@ -1604,7 +1604,7 @@ ul, ol {
   }
 
   .masonry-grid {
-    columns: 2;
+    columns: 3;
   }
 
   .cert-grid {
@@ -1716,7 +1716,7 @@ ul, ol {
   }
 
   .masonry-grid {
-    columns: 1;
+    columns: 2;
   }
 
   .projects-grid {
