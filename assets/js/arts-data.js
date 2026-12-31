@@ -4,7 +4,7 @@ const ARTS = [
     artName: "Azriel - The Last Candle (OC)",
     date: "2026-10-09",
     time: "01 Jam : 43 Menit",
-    image: "images/oktober-2026/Azriel-The_Last_Candle.jpeg",
+    image: "images/oktober-2026/azriel-the-last-candle.jpeg",
     type: "OC",
     description: "Ini adalah karakter original (OC) pertama yang coba kubuat. Namanya Azriel. Entah kenapa nama itu tiba-tiba muncul dipikiranku. Tidak hanya itu, gambar ini juga digunakan untuk belajar teknik hitam legam (Memang ada? Ya gak tau kok tanya saya!). Jujur saja masih kesulitan belajar anatomi dan desain karakter.",
     reference: "none"
@@ -14,7 +14,7 @@ const ARTS = [
     artName: "TryShading",
     date: "2026-10-18",
     time: "45 Menit",
-    image: "images/oktober-2026/TryShading.jpeg",
+    image: "images/oktober-2026/try-shading.jpeg",
     type: "Abstract",
     description: "Ini hanya latihan gambar shading dan bentuk tiga dimensi. Agak kesulitan untuk membayangkan arah cahaya.",
     reference: "none"
@@ -24,7 +24,7 @@ const ARTS = [
     artName: "PixelApple",
     date: "2026-10-19",
     time: "9 Menit",
-    image: "images/oktober-2026/PixelApple.jpeg",
+    image: "images/oktober-2026/pixel-apple.jpeg",
     type: "Pixel",
     description: "Mencoba membuat gambar dengan gaya pixel. Entah kenapa sulit untuk ekspor gambar pixel dari IbisPaintX tanpa membuatnya buram, ini pun aku screenshot layar IbisPaintX-nya agar bisa terlihat HD.",
     reference: "none"
@@ -34,7 +34,7 @@ const ARTS = [
     artName: "PixelCherry",
     date: "2026-10-19",
     time: "9 Menit",
-    image: "images/oktober-2026/PixelCherry.jpeg",
+    image: "images/oktober-2026/pixel-cherry.jpeg",
     type: "Pixel",
     description: "Kenapa orang-orang menyebut gambar ini mirip lato-lato? Tapi memang benar sih.",
     reference: "none"
@@ -44,7 +44,7 @@ const ARTS = [
     artName: "Sunset_with_a_gate",
     date: "2026-10-19",
     time: "50 Menit",
-    image: "images/oktober-2026/Sunset_with_a_gate.jpeg",
+    image: "images/oktober-2026/sunset-with-a-gate.jpeg",
     type: "Pixel",
     description: "Gambar ini dibuat sebagai remastered dari gambar yang kubuat saat masih SD, tentunya bukan pixel. Gate warna merah tersebut terinspirasi dari game Celeste, lebih tepatnya mod Strawberry Jam Collab. Tetapi aku mencari referensi lain di internet, nama gerbang tersebut adalah gerbang torii (鳥居).",
     reference: "https://pin.it/1CKvvtYrJ"
@@ -54,7 +54,7 @@ const ARTS = [
     artName: "OMORI",
     date: "2026-10-20",
     time: "2 Jam 41 Menit",
-    image: "images/oktober-2026/OMORI.jpeg",
+    image: "images/oktober-2026/omori.jpeg",
     type: "Character",
     description: "Karakter ini berasal dari game OMORI dengan nama yang sama. Aku mencoba teknik pointilis meskipun aku tak tahu apakah ini disebut pointilis atau tidak. Yang penting tugas sekolah beres.",
     reference: "none"
@@ -64,7 +64,7 @@ const ARTS = [
     artName: "ONESHOT NIKO",
     date: "2026-10-22",
     time: "3 Jam 12 Menit",
-    image: "images/oktober-2026/ONESHOT-NIKO.jpeg",
+    image: "images/oktober-2026/oneshot-niko.jpeg",
     type: "Character",
     description: "Karakter ini berasal dari game Oneshot dengan nama NIKO, seorang bocah laki-laki (bukan kucing) yang dapat melakukan breaking the 4th wall di dalam game sekaligus lorenya. Meski bukan tugas sekolah, entah kenapa teknik pointilis ini terasa menenangkan dan meningkatkan fokus, daripada terus-menerus doom scrolling.",
     reference: "https://pin.it/8ODPfoflo"
@@ -74,7 +74,7 @@ const ARTS = [
     artName: "Entahlah ini gambar apaan",
     date: "2026-10-27",
     time: "35 Menit",
-    image: "images/oktober-2026/IDunnoWhatThisIs.jpeg",
+    image: "images/oktober-2026/i-dunno-what-this-is.jpeg",
     type: "Abstract",
     description: "Gambar ini dibuat sebagai tugas pada pelajaran Seni Rupa. Semacam game yang dimana setiap 2 menit, gambar di acak dan diberikan kepada orang lain untuk digambar sesuai kreasi mereka. Aku sebenarnya ingin membuat pantai tetapi malah menjadi seperti gedung ketika gambar kembali padaku. Jadi, gambar ini dibuat oleh 4 otak (teman-temanku) yaitu Fazri, Riyad, Azka Al Fawwaz, dan diriku sendiri.",
     reference: "none"
@@ -94,7 +94,7 @@ const ARTS = [
     artName: "The Rook",
     date: "2026-11-10",
     time: "1 Jam 21 Menit",
-    image: "images/november-2026/the_rook.jpeg",
+    image: "images/november-2026/the-rook.jpeg",
     type: "Abstract",
     description: "Gambar ini dibuat sebagai tugas pada pelajaran Seni Rupa. Teknik hitam legam alias siluet.",
     reference: "none"
@@ -104,7 +104,7 @@ const ARTS = [
     artName: "The End",
     date: "2026-11-17",
     time: "35 Menit",
-    image: "images/november-2026/the_end.jpeg",
+    image: "images/november-2026/the-end.jpeg",
     type: "Abstract",
     description: "Apakah gambar ini sudah bisa disebut One Line Art? Entahlah, aku juga tak tahu",
     reference: "none"
@@ -114,7 +114,7 @@ const ARTS = [
     artName: "Dawn To Abyss",
     date: "2026-11-24",
     time: "35 Menit",
-    image: "images/november-2026/dawn_to_abyss.jpeg",
+    image: "images/november-2026/dawn-to-abyss.jpeg",
     type: "Abstract",
     description: "Jujur tidak bisa membuatnya rata hanya menggunakan pensil. Tapi, gambar ini dibuat dengan membuat garis acak lalu menghapusnya. Bisa dibilang subtraktif atau apalah istilahnya.",
     reference: "none"
