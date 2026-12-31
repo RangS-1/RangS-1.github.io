@@ -175,7 +175,7 @@ const ARTS = [
     date: "2026-12-23",
     time: "21 Menit",
     image: "images/desember-2026/the-night.jpeg",
-    type: "flora",
+    type: ["flora", "fanart"],
     description: "Harus nulis deskripsi apa ya?",
     reference: "none"
   }

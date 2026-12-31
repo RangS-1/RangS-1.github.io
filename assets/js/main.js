@@ -359,6 +359,14 @@ function resetArtsImageView() {
   }
 }
 
+function getArtTypes(typeValue) {
+  const values = Array.isArray(typeValue) ? typeValue : [typeValue];
+  return values
+    .filter(type => typeof type === 'string')
+    .map(type => type.trim())
+    .filter(Boolean);
+}
+
 function openArtDetailLightbox(art) {
   const lb = document.getElementById('lightbox');
   if (!lb) return;
@@ -366,7 +374,7 @@ function openArtDetailLightbox(art) {
   resetArtsImageView();
 
   const artName = art.artName || art['art-name'] || 'Tanpa Judul';
-  const type = art.type || '';
+  const types = getArtTypes(art.type);
   const desc = art.description || '';
   const ref = art.reference;
   const dateInfo = parseArtDateInfo(art.date);
@@ -380,13 +388,19 @@ function openArtDetailLightbox(art) {
   const titleEl = document.getElementById('lbTitle');
   if (titleEl) titleEl.textContent = artName;
 
-  const typeEl = document.getElementById('lbType');
-  if (typeEl) {
-    if (type) {
-      typeEl.textContent = `#${type}`;
-      typeEl.style.display = 'inline-block';
+  const typesEl = document.getElementById('lbTypes');
+  if (typesEl) {
+    typesEl.replaceChildren();
+    if (types.length > 0) {
+      types.forEach(type => {
+        const typeEl = document.createElement('span');
+        typeEl.className = 'tag';
+        typeEl.textContent = `#${type}`;
+        typesEl.appendChild(typeEl);
+      });
+      typesEl.style.display = 'flex';
     } else {
-      typeEl.style.display = 'none';
+      typesEl.style.display = 'none';
     }
   }
 
@@ -546,8 +560,9 @@ function initArts() {
 
     const filtered = ARTS.filter(art => {
       if (currentFilter === 'all') return true;
-      const type = (art.type || '').toLowerCase();
-      return type === currentFilter.toLowerCase();
+      return getArtTypes(art.type).some(
+        type => type.toLowerCase() === currentFilter.toLowerCase()
+      );
     });
 
     if (filtered.length === 0) {
@@ -594,11 +609,14 @@ function initArts() {
 
       group.items.forEach(art => {
         const artName = art.artName || art['art-name'] || 'Tanpa Judul';
-        const type = art.type || '';
+        const types = getArtTypes(art.type);
+        const typeTags = types
+          .map(type => `<span class="masonry-item-tag">#${type}</span>`)
+          .join('');
         const item = document.createElement('div');
         item.className = 'masonry-item';
         item.setAttribute('data-id', art.id);
-        item.setAttribute('data-tag', type.toLowerCase());
+        item.setAttribute('data-tag', types.map(type => type.toLowerCase()).join(' '));
 
         item.innerHTML = `
           <img src="${art.image}" alt="${artName}" loading="lazy" onerror="this.style.background='#d4cfc6';this.style.minHeight='200px';">
@@ -606,7 +624,7 @@ function initArts() {
             <div class="masonry-overlay-text">${art.date}</div>
           </div>
           <div class="masonry-item-info">
-            <span class="masonry-item-tag">#${type}</span>
+            <div class="masonry-item-tags">${typeTags}</div>
             <div class="masonry-item-title">${artName}</div>
           </div>
         `;
