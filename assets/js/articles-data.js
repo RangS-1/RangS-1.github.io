@@ -483,6 +483,17 @@ const ARTICLES = [
     date: "2026-12-30",
     readTime: "6 min",
     url: "/articles/apa-itu-nodejs/"
+  },
+  {
+    id: 45,
+    title: "Mari menanam pohon dalam program tobat ekologi",
+    slug: "tobat-ekologi",
+    summary: "Kenapa kita harus menanam pohon? apa dampak pohon dalam kehidupan kita? kita bahas di artikel ini.",
+    category: "journal",
+    tags: ["dokumentasi", "tobat_ekologi", "menanam_pohon"],
+    date: "2026-12-31",
+    readTime: "4 min",
+    url: "/articles/tobat-ekologi/"
   }
 ];
 
@@ -491,5 +502,6 @@ const CATEGORIES = [
   { value: "technology", label: "technology" },
   { value: "game", label: "game" },
   { value: "music", label: "music" },
+  { value: "journal", label: "journal" },
   { value: "art", label: "art" }
 ];
