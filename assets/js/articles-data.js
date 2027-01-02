@@ -494,6 +494,17 @@ const ARTICLES = [
     date: "2026-12-31",
     readTime: "4 min",
     url: "/articles/tobat-ekologi/"
+  },
+  {
+    id: 46,
+    title: "Object Oriented Programming: Konsep class dan object tanpa kerumitan",
+    slug: "object-oriented-programming",
+    summary: "Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.",
+    category: "technology",
+    tags: ["oop", "programming", "bahasa_pemrograman"],
+    date: "2026-01-02",
+    readTime: "3 min",
+    url: "/articles/object-oriented-programming/"
   }
 ];
 

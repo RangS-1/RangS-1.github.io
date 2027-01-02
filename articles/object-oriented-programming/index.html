@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Object Oriented Programming: Konsep class dan object tanpa kerumitan — ./RangS Blog</title>
+  <meta name="description" content="Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.">
+  <link rel="canonical" href="https://rangs.blog/articles/object-oriented-programming/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="RangS Blog">
+  <meta property="og:title" content="Object Oriented Programming: Konsep class dan object tanpa kerumitan">
+  <meta property="og:description" content="Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:image" content="https://rangs.blog/articles/object-oriented-programming/clang.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Object Oriented Programming: Konsep class dan object tanpa kerumitan">
+  <meta name="twitter:description" content="Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.">
+  <meta name="twitter:image" content="https://rangs.blog/articles/object-oriented-programming/clang.png">
+
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="icon" href="../../about/RangS_pfp.png">
+  
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EEKTW2R4R9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-EEKTW2R4R9');
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Object Oriented Programming: Konsep class dan object tanpa kerumitan",
+    "description": "Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.",
+    "author": {
+      "@type": "Person",
+      "name": "RangS"
+    },
+    "datePublished": "2026-01-02",
+    "dateModified": "2026-01-02",
+    "keywords": [
+      "oop",
+      "programming",
+      "bahasa_pemrograman"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="main-nav">
+    <a href="../../" class="nav-logo">./RangS Blog</a>
+    <ul class="nav-links">
+      <li><a href="../../">home</a></li>
+      <li><a href="../../dashboard/" class="active">dashboard</a></li>
+      <li><a href="../../about/">about</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="../../">home</a>
+    <a href="../../dashboard/" class="active">dashboard</a>
+    <a href="../../about/">about</a>
+  </div>
+
+  <main class="page-wrapper narrow">
+    <article>
+    <div class="article-header">
+      <div class="article-header-meta">
+        <a href="../../dashboard/">← semua artikel</a>
+        <span>·</span>
+        <span>[technology]</span>
+        <span>·</span>
+        <span>2026-01-02</span>
+        <span>·</span>
+        <span>3 min read</span>
+      </div>
+      <h1 class="article-headline">Object Oriented Programming: Konsep class dan object tanpa kerumitan</h1>
+      <p class="article-summary">Apa itu Object Oriented Programming? Bagaimana cara menggunakannya? kenapa penting untuk dipelajari? kita bahas di artikel ini.</p>
+      <div class="article-tags-row">
+        <span class="tag">#oop</span>
+        <span class="tag">#programming</span>
+        <span class="tag">#bahasa_pemrograman</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Object Oriented Programming</h2>
+      <p>Object Oriented Programming (OOP) adalah pendekatan dalam pemrograman yang berfokus pada objek dan kelas atau bisa dibilang mengubah kode menjadi bagian-bagian kecil untuk mudah dikelola.</p>
+      <p>Pada artikel ini kita akan bahas lebih dalam mengenai OOP hingga contoh implementasinya.</p>
+
+      <h2>Sejarah OOP</h2>
+      <p>paradigma OOP diciptakan Ole-Johan Dahl dan Kristen Nygaard pada tahun 1960-an. Mereka membuat bahasa pemrograman pertama yang menggunakan konsep OOP yaitu Simula.</p>
+      <p>Pada tahun segitu, programmer membuat aplikasi besar dan sangat kompleks, sehingga mereka kesulitan untuk mengelola atau memeliharanya entah itu perbaikan bug ataupun penambahan fitur baru, itulah mengapa OOP mulai dikenalkan.</p>
+
+      <h2>Cara menggunakan OOP</h2>
+      <p>OOP memiliki 2 komponen utama yaitu class dan object. Class adalah cetak biru untuk membuat object, sementara object adalah instance dari class tersebut. Kedengarannya rumit, tapi coba kita lihat kode berikut:</p>
+      <pre>class Mobil:
+    def __init__(self, warna, tahun):
+        self.warna = warna
+        self.tahun = tahun
+
+    def tampilkan_info(self):
+        print(f"Warna: {self.warna}, Tahun: {self.tahun}")
+
+mobil_a = Mobil("Merah", 2020)
+mobil_a.tampilkan_info()</pre>
+      <p>Aku gunakan Python untuk contoh ini. Jadi, kode diatas adalah contoh implementasi OOP. Kelas mobil memiliki atribut dan metode, lalu variabel mobil_a adalah instance dari kelas tersebut, kita sebut saja object. Yang mana object mobil mengambil data dari class Mobil. Inti dari OOP adalah membuat kode yang bisa dipakai berulang kali, jadi jika kita membuat object mobil baru, maka kita cukup membuat:</p>
+      <pre>mobil_b = Mobil("Biru", 2021)
+mobil_b.tampilkan_info()</pre>
+      <p>Kenapa ini penting? karena jika kita membuat banyak object yang memiliki data yang sama, maka kita tidak perlu menulis ulang kode yang sama untuk setiap object. Jika tidak menggunakan OOP, kurang lebih kodenya seperti berikut:</p>
+      <pre>mobil_a_warna = "Merah"
+mobil_a_tahun = 2020
+def tampilkan_info_a():
+    print(f"Warna: {mobil_a_warna}, Tahun: {mobil_a_tahun}")
+
+mobil_b_warna = "Biru"
+mobil_b_tahun = 2021
+def tampilkan_info_b():
+    print(f"Warna: {mobil_b_warna}, Tahun: {mobil_b_tahun}")</pre>
+      <p>Yang mana kode tampilkan_info_b() mirip dengan tampilkan_info_a(), sehingga ini membuat kode lebih sulit untuk dikelola, bayangkan jika memiliki banyak object, kau harus membuat banyak fungsi yang mirip secara bersamaan.</p>
+      <p>Baca Juga: <a href="../bahasa-pemrograman-javascript/" target="_blank">Javascript: Bahasa pemrograman dengan ekosistem terluas.</a></p>
+
+      <h2>Kesimpulan</h2>
+      <p>OOP membantu kita untuk membuat kode yang lebih terstruktur, mudah dikelola, dan dapat digunakan kembali. karena ingat satu prinsip utama dalam software engineering, yaitu DRY (Don't Repeat Yourself).</p>
+      <a href="../../dashboard/" class="article-nav-link prev">semua artikel</a>      
+    </div>
+
+    <div class="article-nav-row">
+      <p class="section-label">// Komentar</p>
+      <script src="https://giscus.app/client.js"
+        data-repo="rangs-1/rangs-1.github.io"
+        data-repo-id="R_kgDOStWYnw"
+        data-category="General"
+        data-category-id="DIC_kwDOStWYn84DMKbE"
+        data-mapping="title"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="gruvbox_light"
+        data-lang="en"
+        data-loading="lazy"
+        crossorigin="anonymous"
+        async>
+</script>
+    <div class="giscus"></div>
+    </div>
+
+    <div class="related-articles">
+      <p class="section-label">// Artikel lainnya</p>
+      <div class="related-list" id="relatedList"></div>
+    </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-logo">./RangS Blog</span>
+    <span class="footer-text">&copy; 2026 RangS. All rights reserved.</span>
+  </footer>
+
+  <script src="../../assets/js/articles-data.js"></script>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>
